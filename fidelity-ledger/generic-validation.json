@@ -17,13 +17,17 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 3043,
+    "master_body_tokens": 3213,
     "master_budget": 3325,
     "master_capabilities": 5,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "references": {
       "reference-alexander-dialogic.md": {
         "tokens": 2361,
+        "guideline": 19500,
         "cap": 19500,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "technical",
         "sections": 9,
@@ -31,7 +35,9 @@
       },
       "reference-ambrose-learning.md": {
         "tokens": 2535,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
@@ -39,7 +45,9 @@
       },
       "reference-marton-booth-awareness.md": {
         "tokens": 2450,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 8,
@@ -47,7 +55,9 @@
       },
       "reference-multimedia-handbook.md": {
         "tokens": 4516,
+        "guideline": 19500,
         "cap": 19500,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "technical",
         "sections": 46,
@@ -55,7 +65,9 @@
       },
       "reference-van-merrienboer-complex.md": {
         "tokens": 2574,
+        "guideline": 19500,
         "cap": 19500,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "technical",
         "sections": 16,

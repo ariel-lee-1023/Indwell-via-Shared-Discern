@@ -9,7 +9,7 @@
     "references/sources.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
     "references/ste-and-chinese.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
   ],
-  "core_tokens_estimated": 3043,
+  "core_tokens_estimated": 3213,
   "reference_budgets": {
     "reference-alexander-dialogic.md": {
       "sections": 9,
@@ -59,7 +59,7 @@
     "README Mermaid rendering"
   ],
   "runtime_hashes": {
-    "SKILL.md": "7fb95bf47eff6442bae8bcd7778fda20fa2fd815fc43504805bc16eb0d30be31",
+    "SKILL.md": "9976bc49b3ad66a4f75f2a0bc73e641814c41cbd3c623fe776d9fadb023d2d5d",
     "references/reference-alexander-dialogic.md": "ecbaf55113eac814c3c26c9eb502b0ce99f3d8d568c17df7ce3e9951a88b75a4",
     "references/reference-ambrose-learning.md": "62b472f0f709cda94109b1cfe5bfaabcaeae316764d050736e5ad06f27a267a0",
     "references/reference-marton-booth-awareness.md": "9c19d02ce9a356f0d141f79819e8ea5a6d02d17d30f9a9ad585cf18e1c6c755e",
