@@ -1,0 +1,42 @@
+{
+  "dialogic": {
+    "unique_lines": 773,
+    "repeated_lines": 204,
+    "input_tokens": 14752,
+    "unresolved": [],
+    "coverage_fraction": 0.048252184769038704,
+    "budget_alert": false
+  },
+  "learning": {
+    "unique_lines": 732,
+    "repeated_lines": 131,
+    "input_tokens": 12431,
+    "unresolved": [],
+    "coverage_fraction": 0.06533380935380222,
+    "budget_alert": false
+  },
+  "awareness": {
+    "unique_lines": 686,
+    "repeated_lines": 213,
+    "input_tokens": 15045,
+    "unresolved": [],
+    "coverage_fraction": 0.060222983056799226,
+    "budget_alert": false
+  },
+  "multimedia": {
+    "unique_lines": 1516,
+    "repeated_lines": 793,
+    "input_tokens": 26438,
+    "unresolved": [],
+    "coverage_fraction": 0.02090717270483099,
+    "budget_alert": false
+  },
+  "complex": {
+    "unique_lines": 1416,
+    "repeated_lines": 38,
+    "input_tokens": 20690,
+    "unresolved": [],
+    "coverage_fraction": 0.052871331491300126,
+    "budget_alert": false
+  }
+}

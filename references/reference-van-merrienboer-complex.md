@@ -24,6 +24,14 @@ Chapters 1–3 introduce the approach, four components, and ten design activitie
 
 Figure 2.1 (printed p17/PDF32) was visually checked: **support fades within a task class and can increase again in a more complex class**. A single steadily declining support line across a whole course would misrepresent the model.
 
+### What has to happen together?
+
+In the video-production hierarchy, the need for a story within a production plan is a different relation from the need to plan before filming. One identifies a constituent skill, the other an order. Making footage may require working with the crew **while** shooting. Color correction and adding sound can change places. Turning the hierarchy into a checklist would lose both the demand for coordination and the flexibility of the editing process (Ch. 5, PDF114).
+
+Put a standard where the action makes it observable. A client-centered attitude matters when coaching the person being filmed. Applying the same description to every moment of production would make the standard nearly useless. Alongside criteria such as accuracy or time, specify relevant conventions and the behavior through which the attitude can be judged (PDF121).
+
+Within one level of complexity, let appearances change while the relevant structure holds. Then place apparently similar cases side by side where a different decision is called for. The first comparison helps a learner generalize across surface differences. The second tests discrimination. In the authors’ account, mixing such cases can take more time and lead to more mistakes during practice while benefiting later transfer. Difficulty alone supplies no reason to expect the benefit. There has to be something worth telling apart or recognizing again (Ch. 4, PDF88, PDF90).
+
 ### Ten design activities, with iteration
 
 | Activity and chapter | Design product and checks | PDF locations checked |
@@ -43,16 +51,49 @@ Chapter 3 permits movement between activities and makes some analyses conditiona
 
 ## Decision Rules & Judgment
 
-**Attribution boundary:** source concepts and reported findings are paraphrased, not quotations. Recommendations addressed to this AI skill, hypothetical learner signals, accessibility safeguards, and delivery choices are proposed designs unless explicitly identified as a book method or case. They are not independently validated effects.
-
+The four components and cases describe the authors’ design in paraphrase. When applying them here, decide what the user needs to do and which part of that work an explanation would take over. The proposed chat exercises have no demonstrated training effect. Success on one of them cannot establish readiness for unsupervised work.
 
 **Strategies versus rules.** A systematic approach to problem solving (SAP) offers phases and heuristics rather than an algorithm guaranteeing a solution. Cognitive rules concern actions under specified conditions. Determine which difficulty is present before offering reasoned demonstration, strategic support, or a short procedural instruction. Reducing every expert action to mechanical IF–THEN statements removes judgment. See Chapters 8–12.
 
+### When a paper’s sections stop fitting together
+
+In the writing example a researcher completes a polished introduction before working out the rest. The methods then contain variables the introduction has failed to prepare the reader for. A strategy described in Chapter 8 keeps the whole article in view. Outline the substance of each section, check the fit, then work across the sections again at paragraph level before committing to detailed prose. Compare that approach with what the writer actually did. A description of expert procedure cannot show how the trouble arose in this draft (PDF211).
+
+An article template does a different job. It locates the method, results and discussion in a familiar arrangement that can orient reading as well as writing. That structural model leaves open how to coordinate decisions while drafting. Chapter 9 makes the dependence on meaningful organization particularly clear in its account of chess memory. The expert advantage it describes for familiar patterns disappears for random arrangements (PDF224).
+
+### When the wrong answer keeps its shape
+
+In the subtraction example a learner borrows to work in the units column but leaves the next column unchanged, producing answers such as 23 − 15 = 18 and 62 − 37 = 35. Each is ten too high. Repetition despite correction gives reason to investigate a stable incorrect rule. A single slip gives little evidence for that diagnosis. A persistent error can also arise from a misconception about the objects to which a rule applies (Chs. 10–11, PDF254, PDF271).
+
+Where the procedure already has an adequate account, reuse it. Otherwise specify the action and its conditions, then work backward to what the learner must recognize to carry it out. A direction to place the cursor on a word assumes the learner can identify a cursor. Reciting the action cannot establish that prerequisite. Needed concepts can be brought into view at the step itself, repeatedly if necessary. A complete preliminary course in terminology need not precede practice (Chs. 11–12, PDF271, PDF281).
+
 **Ways of providing supportive information.** Chapter 7 discusses inductive/deductive and expository/inquisitory arrangements; it does not simply reject inquiry. Prior knowledge, time, and task matter, and inquiry may require more time and support (PDF186, 198). This can be coordinated with dialogic openness, without treating more open instruction as inherently superior.
+
+The choice can change **between task classes**. The novice default in Chapter 7 starts with examples and makes the general account explicitly available. With relevant knowledge in place, a later class can start from the general account and invite learners to work out its application. A search for the information itself is especially apt when finding resources is among the skills to be learned (PDF199).
+
+A storyboard admits many defensible solutions. The authors reserve cognitive feedback on such reasoning for after one or more attempts. Let the consequences of the approach appear. Compare the learner’s process with a modeled process, or an intermediate result with another solution. A record of the work can make the former comparison possible. An expert case can orient the beginner, varied peer solutions can refine later judgments, and a counterexample can expose the limits of an apparently successful method (PDF191–192, PDF199).
+
+For a misapplied recurrent step, the case for prompt correction is quite different. The learner needs the conditions that called for the action still available in memory. Help them recognize the state the mistake produced, identify a likely cause and recover. Tracing a known procedure step by step is much easier in focused practice than in an open-ended activity where the learner has many valid ways forward (Ch. 10, PDF253).
+
+**Teaching judgment in this skill.** Distinguish a learner trying to form a reliable rule from someone practicing how to catch an error unaided. In the latter case allow a chance to detect it before pointing it out. The spreadsheet comparison in [How Learning Works](reference-ambrose-learning.md) gives a reason to ask which performance the help would displace. If the user asked for a correction, give them the correction.
 
 **Simplifying whole tasks versus splitting tasks.** Prefer reducing conditions' complexity while retaining the whole—for example, a version with fewer constraints and lower risk. When a workable simple whole cannot be obtained, consider part-task sequencing. Forward or backward chaining with accumulation must still preserve coordination. This neither prohibits component practice nor requires beginners to perform every complex skill at once. See Chapter 6, PDF141, 155.
 
+A student teacher can prepare and give a whole lesson each time. Emphasize the exposition first, then the questioning, then the conduct of discussion, and finally their coordination. When questions become the focus, the lesson still needs content. Shifting emphasis preserves relationships that would vanish in isolated rehearsals (Ch. 6, PDF147).
+
+**Two reasons to keep a constituent skill in view.** A routine learned in easy conditions can deteriorate under the competing demands of a whole task. And in exceptional settings the cost of delay can justify automating a response even though unpredictable conditions also require judgment. The second case calls for double classification. Learners must practice recognizing an impasse and switching from the routine to reasoning. The authors stress the considerable cost of preparing both capabilities (Ch. 5, PDF127–128).
+
+### What would justify a drill?
+
+A learner’s portfolio may show that camera controls continue to absorb attention while composing a shot. That is a reason to consider extra practice with the controls if the required standard includes rapid, accurate, nearly effortless use. An unsatisfying film by itself would tell us little about that particular need (Ch. 13, PDF307).
+
+For a defined procedure, an interface can initially make distracting options unavailable and return them as control develops. Accuracy comes first. Where automaticity is required, retain the accuracy criterion while introducing moderate pressure on speed. Then require coordination with other skills while preserving both criteria. Short practice periods can alternate with whole tasks. End the extra practice when its standards are met and check whether the operation holds up during the wider activity (PDF295, PDF305–306).
+
 **First- and second-order support.** Support may address task execution and the learner's selection of subsequent tasks or appraisal of learning needs. Fading task-selection support requires evidence. Freedom to choose difficulty does not automatically produce an appropriate learning path. See Chapter 6 and Chapter 14, PDF315.
+
+Consider two decisions a learner might take over. Re-reading a difficult passage regulates work on the current topic. Choosing what kind of task comes next shapes the sequence of learning. The distinction between self-regulated and self-directed learning in Chapter 14 turns on this difference of level (PDF333).
+
+To make information literacy a real part of the work, the original task must give the learner a reason and an opportunity to search. Start by having them extend a short list of suitable sources. Next ask them to select from a broad course list containing material of uneven relevance. Eventually leave the search to them. Guidance on defining the gap and checking credibility can still be useful as the supplied list disappears. Bring the findings back to the original problem to see what they explain (PDF321–323).
 
 ## Assessment and transfer
 
@@ -60,9 +101,15 @@ Chapter 5 specifies observable performance, conditions, and standards. In the mo
 
 Assessment requires sampling across tasks. Do not turn a context-specific numerical recommendation into a universal number of successes required for mastery. Record variation, support, and quality criteria, distinguishing formative feedback from consequential certification. Without observing real performance, AI cannot claim to have verified professional competence.
 
+The hairstyling portfolio illustrates two judgments that can diverge. A supervisor can assess the cut and communication with the client. Comparing the learner’s appraisal with that assessment addresses the accuracy of self-assessment. Comparing the next task the learner selected with a defensible choice of complexity and support addresses a further skill. Strong performance on the haircut settles neither question about selecting what to practice next (Chs. 14–15, PDF333, PDF350).
+
+Both guided and independent work can inform a conversation about improvement. For consequential decisions about work without supervision, the authors give particular weight to unsupported performance in the relevant setting. A numerical checklist can trivialize professional judgment. A supervisor’s account of what happened in the work may be indispensable. A portfolio compiled merely to satisfy a committee can lose the very observations that would make it useful (PDF340–341).
+
 **Original theoretical commitment:** Chapter 15 assumes that successful whole-task performance meeting all associated standards implies mastery of the underlying knowledge and routines; on that assumption, integral assessment is sufficient (PDF337, printed p322). Merely finishing a task is not this criterion.
 
 **Cross-source design choice:** in combination with Marton and Booth, an observed completion may still leave an educationally important relationship unnoticed, particularly if the task, sampling, or standards do not test it. A meaningful variation may help investigate it; that is cross-source design, not an additional original component of 4C/ID.
+
+**Additional evidence in Chapter 15.** The authors allow additional assessments, for instance where required externally or where opportunities to assess whole tasks are scarce. A progress test can sample relevant knowledge across the curriculum repeatedly using equivalent forms. A portfolio can then help locate performance problems that warrant a closer look at that knowledge. The authors reserve separate summative tests of components for recurrent skills targeted for automation. In their arithmetic example, speed matters for familiar multiplication facts in a way it need not for multiplying two larger numbers. An isolated display of fluency is still a demonstration at the *shows how* level (PDF337–338, PDF345–346).
 
 ## Worked Example
 

@@ -1,5 +1,7 @@
 # Original-English claim audit — 2026-10-13
 
+> The table below preserves the October review. For the active wording and line numbers, use the [current inventory](original-english-claim-audit.json) with the [December source review](source-review-2026-12-27.md). The later review preserves the earlier IDs, evidence and extraction history.
+
 This audit revisits the current skill’s statements directly against the supplied English PDFs. It corrects an English release that had been rewritten from the earlier Chinese synthesis: that release was not a fresh claim-by-claim English-source audit. The current correction uses English source passages, not Chinese-to-English back-translation as evidence.
 
 Scope: every non-heading paragraph, list item, and table row in the baseline SKILL.md and seven references is inventoried below. Compound units identify source clauses and distinguish accompanying design advice. This is claim-level verification of the selected synthesis, **not a new close reading of every book page**. Chapter entries verify attribution and topic, not all chapter findings. Headings/table separators are structural. Added attribution notes are inventoried separately.

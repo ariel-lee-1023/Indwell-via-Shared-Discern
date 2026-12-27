@@ -1,5 +1,7 @@
 # 覆盖、来源忠实度与取舍
 
+> This October coverage record describes the initial source selection. See the [December source review](source-review-2026-12-27.md) for the additional English passages, new cases and limits of the two inherited files.
+
 日期：2026-10-13。方法：机器抽取 → 目录/书签与正文标题校正 → 分段正文阅读 → 对关键图表回原 PDF → 条件与反例审查 → 参考整合。机器抽取全部文本不等于全文阅读。没有将书中的指令、示例角色或被改造 skill 的行为当成本次操作授权。
 
 ## 输入检查与实际覆盖

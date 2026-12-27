@@ -24,7 +24,7 @@
     "budget_kind": "advisory",
     "references": {
       "reference-alexander-dialogic.md": {
-        "tokens": 2361,
+        "tokens": 4058,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -34,7 +34,7 @@
         "budget": 10298
       },
       "reference-ambrose-learning.md": {
-        "tokens": 2535,
+        "tokens": 4065,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -44,7 +44,7 @@
         "budget": 7269
       },
       "reference-marton-booth-awareness.md": {
-        "tokens": 2450,
+        "tokens": 4111,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -54,7 +54,7 @@
         "budget": 7543
       },
       "reference-multimedia-handbook.md": {
-        "tokens": 4516,
+        "tokens": 7075,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",
@@ -64,7 +64,7 @@
         "budget": 18524
       },
       "reference-van-merrienboer-complex.md": {
-        "tokens": 2574,
+        "tokens": 4974,
         "guideline": 19500,
         "cap": 19500,
         "budget_kind": "advisory",

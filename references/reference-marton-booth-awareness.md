@@ -13,10 +13,15 @@ Ference Marton and Shirley Booth, 1997. Based on the supplied English Markdown a
 
 The eight chapters address what learning takes; qualitative differences in learning; the experience of learning; educationally critical differences in understanding the world; the anatomy of awareness; phenomenography; learning to experience; and a pedagogy of awareness. The epilogue connects discernment, simultaneity, and variation. The first half establishes the research object and its description; the second develops implications for learning and teaching. This is not a fixed instructional sequence. The authors distinguish their focal concern—qualitative changes in ways of experiencing—from learning that adds detail or develops mastery within an existing way of experiencing (PDF154–155, printed pp138–139).
 
+### What the comparison can reveal
+
+The researcher selects a phenomenon, arranges situations in which people can encounter it and revises the focus while examining their responses. The encounter can itself alter what participants attend to. A fragment of an interview has two contexts. Compare it with passages about the same matter across the material, then return to its place in the speaker’s own account. Moving between these readings can alter which differences seem significant (Chapter 6, PDF145, PDF148–149).
+
+**Different films, different limits.** In Hasselgren’s study, student teachers viewed different films of children playing on different occasions. Pooling the accounts disclosed differences in organization. Some picked disconnected incidents, some concentrated on a single part, some followed the sequence and others organized events around an idea. The changing films prevented an equivalent comparison of the meanings viewers gave the same events. The design made structural differences available while limiting claims about meaning (PDF148–149).
+
 ## Decision Rules & Judgment
 
-**Attribution boundary:** source concepts and reported findings are paraphrased, not quotations. Recommendations addressed to this AI skill, hypothetical learner signals, accessibility safeguards, and delivery choices are proposed designs unless explicitly identified as a book method or case. They are not independently validated effects.
-
+Read the cases as paraphrased accounts of ways of experiencing a particular object. For this skill, a gesture the user describes, a choice they make or a revision they offer can suggest a useful comparison. That proposal has no independent validation. A single exchange cannot establish a stable category for the person.
 
 | Distinction and location | Observable indication | Possible action and adjustment |
 |---|---|---|
@@ -29,6 +34,16 @@ The eight chapters address what learning takes; qualitative differences in learn
 
 The observation and action columns contain **unvalidated adaptations for this skill**, including the use of nonverbal performances and the caution about silence. The theoretical distinctions and cases belong to the authors. Do not retroactively attribute the complete taxonomy of later variation theory to this book, or reduce variation to experimental control of variables alone.
 
+### When an instruction draws attention away from the object
+
+In a reading study, some participants answered questions about meaning and others answered factual questions. Both groups also summarized what they read. A later chapter with common questions produced wider differences within the first group, with no overall winner. Some weaker responses named topics without saying what the text conveyed about them. One interpretation is that producing a summary had become more salient than the message being summarized (Chapter 8, PDF186).
+
+A follow-up on Kafka’s *Before the Law* asked some readers to consider alternative meanings or explanations. A week later the more elaborate directions had failed to elicit the two more advanced readings identified earlier. The instructed groups displayed less variation in interpretation than the control group. Requiring several alternatives can make production of a list the task, even when the aim is a richer experience of the text (PDF186–187).
+
+The comparison with history teaching matters. In Martin and Ramsden’s study, students reflected on how they learned using the history material they were studying. Outcomes, including essay and examination performance, favored that approach over work on general learning skills apart from the curriculum. The activity of reflection still had a particular historical object (PDF187).
+
+If an explanation has produced a list of readings, return to one passage on which they differ. Show what becomes intelligible on one reading and remains hard to account for on the other. A further interpretation is worth adding when it changes how some part of the text can be understood.
+
 ## Worked Example
 
 First identify the object, then examine what aspects the learner holds together. In a recursion problem, is it experienced as a programming construct, repetition, or self-reference? Saying “recursion” does not establish which relationship is understood. A learner might compare whether two programs express the same relationship, locate a stopping condition, or revise a program, provided sufficient programming background exists. Correct syntax and successful execution do not automatically show conceptual grasp of recursion. The three categories come from the book (PDF110, printed p94); program comparison, stopping-condition inspection, and revision are proposed teaching actions, not a reproduced research protocol. Locations: Chapter 4 review, L4175–4265; Chapter 5, L4780–4850.
@@ -37,9 +52,34 @@ The book's physics, number, and recursion materials show why quantitative answer
 
 **Book figure:** Figures 2.7 and 2.8 (printed p25, PDF41), attributed to Säljö (1982), depict different ways of understanding a particular text: thematic, hierarchical organization (D) and organization following the text’s order (S). The authors prefer the more complex D outcome in this study; S does not mean a general sequence of events. The Markdown here is badly damaged; the PDF figures were visually checked. Determine the relationship the task needs: a sequential diagram is not generally inferior to a hierarchical one, since a process may require sequence. The contrast concerns organization of an object, not the ranking of graphic appearances.
 
+### Nine marbles and two boxes
+
+A child counts nine marbles. Someone puts them into two boxes without letting the child see the split. One imagined pattern of guesses is four and six, then three and five. The guesses treat the amounts as rough parts of a whole, yet neither pair adds up to nine. In another pattern the child changes the first number and keeps giving nine for the second. Imagine a row split at a movable boundary. The last marble in the first part changes as the boundary moves. The last marble in the second part still bears the name nine. The child may be naming that endpoint, though the number of marbles in the second part has changed (Chapter 4, PDF79–80).
+
+The account distinguishes five ways of experiencing small numbers (PDF79–81).
+
+- **Extents** emphasize approximate amounts. **Names** emphasize positions in an ordered series.
+- **Counted numbers** can coordinate two tracks, saying successive numerals while separately keeping count of how many have been said.
+- **Finger numbers** can make order and quantity present in one pattern. A whole hand and two more fingers can show both seven and the parts five and two. Fingers can also serve simply as counters.
+- **Number facts** involve simultaneous access to order, quantity and the parts within the whole. Reciting a memorized sum alone gives little evidence about that relationship.
+
+The description is deliberately partial. A child may move among these ways of dealing with numbers. Even the visible act of holding up fingers leaves open which relationship the child has brought into focus.
+
+**A check on the medium.** In the study of blind children discussed by Ahlberg and Csocsan, some proficient children used the structure of sets, attending to groups of objects together. A visible pattern of fingers is one possible route to the relationship. The account leaves the developmental paths open (PDF82–83).
+
+### A particle inside a substance or a substance composed of particles?
+
+In the studies by Renström and colleagues, mentioning atoms can coexist with an image of a substance that contains little particles. Shifting attention to the particles as constituents opens a different question. Which properties belong to those constituents, and which depend on their arrangement and relations? The wetness of water cannot simply be assigned to each molecule. The important difference in the accounts is what a learner can now explain about matter, even where the same noun appears in both accounts (Chapter 4, PDF94–95).
+
 ## Teaching design and evidence limits
 
 Chapter 8's peer-teaching cases distinguish giving answers or operating the mouse for another child from helping the child grasp a relationship (L9840–9910). This directs attention to who is doing the discerning; it does not prohibit teacher explanation or demonstration. This skill consequently makes demonstrations inspectable and, when appropriate, leaves a choice or revision to the learner. Whether to invite participation still depends on the user's purpose.
+
+**How close do three equal parts come to a hundred?** In Wistedt and Martinsson’s discussion, three girls who have just found quarters try to express thirds as percentages. The old answer of 25 no longer works. They try integers, inspect the diagram, try to divide a hundred drawn hearts and test different decimals. Three lots of 33.4 make 100.2. Three lots of 33.3 make 99.9. The shortfall in the total falls from 0.1 to 0.01 when each part is written as 33.33. The unresolved remainder has become a quantity they can examine (Example 8.7, PDF209–211).
+
+The observer first draws attention to what must accompany 33, writes down the girls’ suggestions, steps back as their approaches diverge and returns to the distance between their sum and 100. Intervention changes with what has become available to notice. The girls’ progress consists in working with the size of the error. The episode does not establish that they had acquired a general theory of recurring decimals (PDF210–211).
+
+**Where the alternatives came from.** In Lybeck’s density teaching, prior interviews had already mapped differences in how pupils understood density. The teacher could make those differences material for scrutiny alongside practical work. In the thirds episode, the observer could draw on alternatives as the pupils generated them. In both settings, the comparison concerns a relationship in the subject matter (Example 8.8, PDF212).
 
 Chapter 7's physics study concerns particular learners, tasks, and a short teaching period (L7800–7860). Do not combine denominators from different tables or upgrade associations into established causation. In Chapter 8's ecological-cycle comparison, classes did not receive identical visiting instruction (L9240–9310); results cannot all be attributed to one design variable. Neither study establishes one-to-one AI teaching efficacy.
 

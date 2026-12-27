@@ -1,5 +1,7 @@
 # Current validation — original-English source audit
 
+> The [December source review](source-review-2026-12-27.md) records the latest passage checks. The [current integrity report](original-english-audit-validation.json) and [fold-in report](foldin-validation.json) cover the updated files. Descriptions of earlier scans and browser checks below retain their original scope.
+
 The English runtime passes the existing-skill fold-in checks in [foldin-validation.json](foldin-validation.json), including all-English SKILL.md/references, the response-language rule, links, routing, budgets, MIT license, and discovery link. The unmodified generic validator's report is retained in generic-validation.json; its one directory-shape objection concerns the intentionally retained examples/. No other error is waived.
 
 The earlier local-draft reports are preserved under local-draft-2026-10-13/. They describe the Chinese draft, not this runtime. The original reading and coverage records remain historical. New direct-English passage checks, source hashes, and item-level dispositions are recorded in the [source audit](original-english-audit.md). See [English revision](english-release.md) for scope and publication authorization.

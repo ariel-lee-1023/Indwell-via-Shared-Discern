@@ -1,8 +1,8 @@
 {
   "status": "pass",
   "errors": [],
-  "inventoried_units": 299,
-  "distinct_pdf_pages_with_spans": 196,
+  "inventoried_units": 393,
+  "distinct_pdf_pages_with_spans": 313,
   "not_claimed": [
     "all pages read in full",
     "fresh STE verification",
@@ -10,12 +10,12 @@
     "AI teaching efficacy"
   ],
   "runtime_sha256": {
-    "SKILL.md": "9976bc49b3ad66a4f75f2a0bc73e641814c41cbd3c623fe776d9fadb023d2d5d",
-    "references/reference-alexander-dialogic.md": "ecbaf55113eac814c3c26c9eb502b0ce99f3d8d568c17df7ce3e9951a88b75a4",
-    "references/reference-ambrose-learning.md": "62b472f0f709cda94109b1cfe5bfaabcaeae316764d050736e5ad06f27a267a0",
-    "references/reference-marton-booth-awareness.md": "9c19d02ce9a356f0d141f79819e8ea5a6d02d17d30f9a9ad585cf18e1c6c755e",
-    "references/reference-multimedia-handbook.md": "da65ca50fcb2b6b0ef14247a5b332ea6c469246308cd9cb6d71c50bd922b553f",
-    "references/reference-van-merrienboer-complex.md": "b3a139fae578edbb7f090a429bba91d21523e0eacaa2bb924970a866b4e842d0",
+    "SKILL.md": "f73e3ed67333eb6ddc03c7399d5a9c1bc0eeb2f92edb6193efcd2d329cafd56f",
+    "references/reference-alexander-dialogic.md": "65fa6a048584a18568b7942eae917555fb1a28f693e36d5373f2be87a32f1047",
+    "references/reference-ambrose-learning.md": "930bb65f9b961c20461e297843c4ea992726def60c11e7023f2e71eb228110f7",
+    "references/reference-marton-booth-awareness.md": "e966308b8b63049238f3056eca9f61285d12a1c1b74b9668274a57ed5a3e661e",
+    "references/reference-multimedia-handbook.md": "d39f846a456b51beebbadf7949b0cf59030dc8c75f06c63b40f8306796340f7d",
+    "references/reference-van-merrienboer-complex.md": "37338cd8b20675e835fab446b2545e2d02aab385d602166aa3e269fc1b379006",
     "references/sources.md": "f4c01d28393115f3b0496754f5b656478f2bc75bce2c9a9f51df3614ea6203a1",
     "references/ste-and-chinese.md": "ef5429ec3a9587aaed4fd8d26fab81aee27563685a5d76dc79f4e16dc438657c"
   }

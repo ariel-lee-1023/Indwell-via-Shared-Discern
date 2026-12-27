@@ -1728,5 +1728,1225 @@
     "end": 5400,
     "sha256": "c217c1e27205d5565336c643e5448ee6d288b40f5c600a6f48477875d7830aec",
     "purpose": "direct English claim-by-claim verification"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 26,
+    "start": 33,
+    "end": 3116,
+    "sha256": "d5f12280890da602e4385b8f4b13d4aefa245083f95a8d07454af4bf07aedd74",
+    "purpose": "Follow a classroom exchange through its moves and competing interpretations.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 27,
+    "start": 26,
+    "end": 2584,
+    "sha256": "99df6b223ad7689683a08e73250e1e767c66c8262cd1a0cbb120b3069a78600f",
+    "purpose": "Follow a classroom exchange through its moves and competing interpretations.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 28,
+    "start": 26,
+    "end": 2886,
+    "sha256": "063cb3e788b1b5d864655f711311363bf22ea8ff33ecb62c949f9830783fac83",
+    "purpose": "Follow a classroom exchange through its moves and competing interpretations.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 29,
+    "start": 42,
+    "end": 2989,
+    "sha256": "2da88a74bbc50bf97216f71266f7e5441e55163dfa565dbc870f4995cc79b836",
+    "purpose": "Follow a classroom exchange through its moves and competing interpretations.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 65,
+    "start": 38,
+    "end": 2715,
+    "sha256": "4a07df21dd47b2f3553d5b548cf7cbdca40994cade9ea0f9795516910d9613be",
+    "purpose": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 152,
+    "start": 48,
+    "end": 3004,
+    "sha256": "80a1ff01db6a60f3bfa5c85e68550d6aacea5dd0bf289b59247378b54a75da61",
+    "purpose": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 160,
+    "start": 43,
+    "end": 3152,
+    "sha256": "e0d5df1a1d5117480528d81dfc43713d9089bee46a289cf158e86fd96eb2e238",
+    "purpose": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 66,
+    "start": 60,
+    "end": 2525,
+    "sha256": "fc223a36c6d9b0f066a781d40691dc67c8b4ac909b23481f9a5ec6da031cf9af",
+    "purpose": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 168,
+    "start": 34,
+    "end": 2617,
+    "sha256": "9b8a59a33a715a4e59ffdb89610b4daf83548c526cb73765d5dbf4db496f34c6",
+    "purpose": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 170,
+    "start": 53,
+    "end": 2586,
+    "sha256": "f5f6e54c0baad396649b5ed7e23442975189c219c478fc876dd6e3e2f5838444",
+    "purpose": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 183,
+    "start": 61,
+    "end": 3431,
+    "sha256": "fd7e8606f6f0d5d9d105d406fd99e50d6ad8fcd56e93f9ecb042add57b013f04",
+    "purpose": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 127,
+    "start": 47,
+    "end": 3362,
+    "sha256": "1e027aa126819ea4cb249317d5495160f4a3f3145357a05fe9facc892336760e",
+    "purpose": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 128,
+    "start": 36,
+    "end": 2965,
+    "sha256": "51b6ffacede0df428d4a93990ceadac54dc00aa940ce3250f55e9ce0139da203",
+    "purpose": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 129,
+    "start": 28,
+    "end": 2931,
+    "sha256": "03ceb2ff25dc5abfa04b5530296575d975e79897b8691aa49e000d00824c99b1",
+    "purpose": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 172,
+    "start": 108,
+    "end": 2352,
+    "sha256": "ead85bd8d0b510696ed4800c51828f8b9e47cb74b897a0498915b68b8f4d338f",
+    "purpose": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 173,
+    "start": 44,
+    "end": 2241,
+    "sha256": "1c42884cff48cc61a011d19c7a223e38c89fb8315c75e3d771b3fc8fa1570307",
+    "purpose": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 174,
+    "start": 63,
+    "end": 2541,
+    "sha256": "2083ef3a54ea2c8613ea88e30363af2419f902cf8e3728a2e6711bcf3ff659a0",
+    "purpose": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "dialogic",
+    "pdf_page": 175,
+    "start": 48,
+    "end": 1226,
+    "sha256": "f4da8c646953e39a89a1b64ab988a7bace07bf1eba0bbb2e62c546fa2c0ee67c",
+    "purpose": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 42,
+    "start": 0,
+    "end": 2128,
+    "sha256": "ed5043bf3e1c43d96ad4cbedd593ad7aa76e2fbff27711461f77a832b3b6b6e9",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 43,
+    "start": 0,
+    "end": 2150,
+    "sha256": "172d676915175c2fa6f34e923d1d78a77ef5e7d94e91f0e6906af32e5ed0d878",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 44,
+    "start": 0,
+    "end": 1918,
+    "sha256": "f5ce33975174295101d5f8f99d78046903f5903cdf04cd1a1297ef9fce1749c7",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 75,
+    "start": 0,
+    "end": 1989,
+    "sha256": "8e354b4244bc6600d3f27c18dde63fe958faf63e4278e67cfbec0468d42fb47f",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 76,
+    "start": 0,
+    "end": 1089,
+    "sha256": "d74fcaab2bb277b6b4b8aebbdbbe15579ca21a64f8d70c994e1d9fa7c03339e7",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 77,
+    "start": 0,
+    "end": 2189,
+    "sha256": "0969925ec8b70893a090f167e63fe6a6446056fd605444fdd5c8a8a02c12f0cd",
+    "purpose": "How does prior activation depend on the relevance and organization of what comes to mind?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 102,
+    "start": 0,
+    "end": 1961,
+    "sha256": "2bb0a362e7c6e697e9ae0fc9ae3e3ee63730436478419215fd431000b3d30fdc",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 103,
+    "start": 0,
+    "end": 2239,
+    "sha256": "e8405f05de63e857d9bd6d34b1ab70c136f709ff4d73482948694bca9a392629",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 106,
+    "start": 0,
+    "end": 1432,
+    "sha256": "58c7fab1c2ba35ab793622e6d1b2f12e7d0f0c12a20b40b9a55d9bad67491ca1",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 127,
+    "start": 0,
+    "end": 2118,
+    "sha256": "19c507dc8aa9d7a94c3b80803607069a581502fd9d92e32cc75678e6fc3e1f66",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 128,
+    "start": 0,
+    "end": 2091,
+    "sha256": "b2ee0613ce766837ed0fc653190dbaf8a5327d748e9ca0354b21aaf606ddc5c9",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 129,
+    "start": 0,
+    "end": 1928,
+    "sha256": "2e6ce002eb8dc112160a77a751eef7722439de1fe155a7ca3b2bef0d9606b6f0",
+    "purpose": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 156,
+    "start": 0,
+    "end": 1882,
+    "sha256": "c8db864fcd172ecd9a89f0a7dedd9c0c574d8a7604896aa9f4b3d78ab1f648a7",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 166,
+    "start": 0,
+    "end": 2036,
+    "sha256": "55393abb158c36f6735321a4dfea2b60475ed2ccc91651a298f3c7da0a1830f6",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 169,
+    "start": 0,
+    "end": 2017,
+    "sha256": "4abcd79b9b4eb07d85751cf7d9ce9ae97bc0684a5f48daa67596904ce2c715e7",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 170,
+    "start": 0,
+    "end": 1729,
+    "sha256": "689e381c788a91bdd7d68d80ee1e4f29d9a18e2af54195f24b261d8a2d731f2b",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 202,
+    "start": 0,
+    "end": 1992,
+    "sha256": "5915ff18c7b59a25043bfd7492992eda6f2bc453a103d258e8fd57d5627bb5b8",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 203,
+    "start": 0,
+    "end": 2034,
+    "sha256": "02adddffa694b0d5fa680b430ffbcc2b45ea329020c06ea9e0000e3515fb91f9",
+    "purpose": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 220,
+    "start": 0,
+    "end": 1933,
+    "sha256": "526fe0c1b72d414b284e703884b6edf8b196058b96c05935f325d3fcb1b98906",
+    "purpose": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 224,
+    "start": 0,
+    "end": 2083,
+    "sha256": "a007493179a68c9f17b52e3ff23e819f791fcad42aecec50e657e8350b15ed4a",
+    "purpose": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 225,
+    "start": 0,
+    "end": 1967,
+    "sha256": "938fffc43db0c4120d0e121aca710e3bb6254e50455391062749508a1c0cdd59",
+    "purpose": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 226,
+    "start": 0,
+    "end": 2019,
+    "sha256": "a497e179443f84e8362aa2a16d6bee3266da36bdf5b16e4dbdde70021f6f2bcf",
+    "purpose": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 79,
+    "start": 0,
+    "end": 3483,
+    "sha256": "53379a40e4f258cef499f11e5746b446676baced93ecd3f9c418b93c1ecf59e0",
+    "purpose": "How do children reach the same result while attending to different number relations?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 80,
+    "start": 0,
+    "end": 3124,
+    "sha256": "1921971568c6b1a229c1f57144be5f19f60402e955ceb3dc4ac62dea748e9473",
+    "purpose": "How do children reach the same result while attending to different number relations?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 81,
+    "start": 0,
+    "end": 2636,
+    "sha256": "522e4b1f60bb4400404c9a4308ec4ba5cf2fe257aa3b8855aabcf311d0e5678b",
+    "purpose": "How do children reach the same result while attending to different number relations?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 82,
+    "start": 0,
+    "end": 3618,
+    "sha256": "b094d35e61fd12302a288ebfba8d0a6a8d14efee62c328b5cff7c442f0a5986d",
+    "purpose": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 83,
+    "start": 0,
+    "end": 1673,
+    "sha256": "d697c95c6d14cc86d6a3eebcc3b01d2c2a2870624564be7af56e4922c4a2f7e8",
+    "purpose": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 94,
+    "start": 0,
+    "end": 2305,
+    "sha256": "3334c1583ddde4a129e31dfadfc779af6fcd62dfff3488fa419f8431fac745d3",
+    "purpose": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 95,
+    "start": 0,
+    "end": 1863,
+    "sha256": "8a377d4a1b56168b99b0735f43d6d4a3acea1b94a40223fe25f2e1147182bc3d",
+    "purpose": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 145,
+    "start": 0,
+    "end": 3230,
+    "sha256": "7e12a0edb6b5c84e8d6aa7eb8c8e46fc289d7b179b4e914aeaf171d58e844722",
+    "purpose": "How does a researcher retain context when comparing excerpts across accounts?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 148,
+    "start": 0,
+    "end": 3454,
+    "sha256": "74638fffb4c27cb7d67ab15e13f7bcd7769e2079296415ad9b0213e2d4a3924a",
+    "purpose": "How does a researcher retain context when comparing excerpts across accounts?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 149,
+    "start": 0,
+    "end": 3620,
+    "sha256": "2603bf17454e721204c5ed43860c2f0e39efa6e26e9db253a2fb257aa70b3b44",
+    "purpose": "How does a researcher retain context when comparing excerpts across accounts?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 186,
+    "start": 0,
+    "end": 3604,
+    "sha256": "eb76b965f136773566a1e53eacce9dff856aa6e6c430d8d149c700b29267ed3f",
+    "purpose": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 187,
+    "start": 0,
+    "end": 3275,
+    "sha256": "e5812df5204d2de93bc04febef51680fb37324f3abc7dfefef80de7fe6c7696f",
+    "purpose": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 210,
+    "start": 0,
+    "end": 2379,
+    "sha256": "f66756025721edb07d8cfeb8b99109c119f86782f514c776fd3167546a18837d",
+    "purpose": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 209,
+    "start": 0,
+    "end": 2654,
+    "sha256": "f5d943c50a091cb75b3b94af06fb1682ac804889fb33af176ef10d2a730e4e5f",
+    "purpose": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 211,
+    "start": 0,
+    "end": 3519,
+    "sha256": "d1f4bcbb8ebb9b10bd6bcefc9f87285f51e3308becfeb711911cc889d4d4de29",
+    "purpose": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "awareness",
+    "pdf_page": 212,
+    "start": 0,
+    "end": 3271,
+    "sha256": "df5345a98d130cc1c583605ccf9d378df6e64acf99ecd8882ce9326ec56e6aae",
+    "purpose": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 182,
+    "start": 0,
+    "end": 3143,
+    "sha256": "5a528cab36faec1f55eab09203987cdb0fc212f5adfdca4ffc97d49d1c789839",
+    "purpose": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 195,
+    "start": 0,
+    "end": 2800,
+    "sha256": "8b7368997182fd033a1ebb6ac4f92ac1d9323ae8a2df57fb31712e58d2c4994b",
+    "purpose": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 199,
+    "start": 0,
+    "end": 2842,
+    "sha256": "6e722be21222bc69afaa63267c42b39613dc46f17aef14c4fe59fc5e4f96ac71",
+    "purpose": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 336,
+    "start": 0,
+    "end": 2551,
+    "sha256": "78f9f8c1ad578e754e0bd377d453c0e4840cebb70950b16460f7d7a815e5a5cc",
+    "purpose": "What operation does an animation or concept map require, and what is the relevant comparison?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 341,
+    "start": 0,
+    "end": 2491,
+    "sha256": "d9612f9ca4899291bcead996e96c58cac41010a47f7e9a30c3d640db1c9b91b8",
+    "purpose": "What operation does an animation or concept map require, and what is the relevant comparison?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 342,
+    "start": 0,
+    "end": 1189,
+    "sha256": "4d8ae6bcb7dd59d1ff1d81295b57dd34b47f4de30a6cc7d2649bd630b31237c2",
+    "purpose": "What operation does an animation or concept map require, and what is the relevant comparison?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 375,
+    "start": 0,
+    "end": 2040,
+    "sha256": "8620c92376d8d53d660ac35691cdc1e8ce14ae363ce154bc5606078ca34b6600",
+    "purpose": "What operation does an animation or concept map require, and what is the relevant comparison?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 377,
+    "start": 0,
+    "end": 2116,
+    "sha256": "27f43a0e2626a93285502ea925e1fbf598377389117e0be2acad9214a9c31a15",
+    "purpose": "What operation does an animation or concept map require, and what is the relevant comparison?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 341,
+    "start": 2491,
+    "end": 4540,
+    "sha256": "d9d89ab924c003b51f82e4a0630b1381f5785b342ba024c49784cfcd362ea191",
+    "purpose": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 416,
+    "start": 0,
+    "end": 1636,
+    "sha256": "d0418eebbc52a4c52bcb4128ca2c3ca21dc4b74165cb90b1dc9699994dcf483b",
+    "purpose": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 417,
+    "start": 795,
+    "end": 2580,
+    "sha256": "a6feb5c4ea60c75316ed69bd509b74587edcb7a3b7256eb969c52887cc5f430f",
+    "purpose": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 444,
+    "start": 0,
+    "end": 1985,
+    "sha256": "3de03420a0c9c2d2d31376f3dfe4cd6c8369a3bab8c0dc8c5c7e5bd07f843d76",
+    "purpose": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 448,
+    "start": 0,
+    "end": 1079,
+    "sha256": "92c40ba925a4991746508598809a765a458617deeed6add9f4d0c29483b7e278",
+    "purpose": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 341,
+    "start": 4540,
+    "end": 6118,
+    "sha256": "087212f530a24dcc15d2fe3965f99030b28d5a5cb7e8c1acb7b2274de347c316",
+    "purpose": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 465,
+    "start": 4314,
+    "end": 6447,
+    "sha256": "e1963fab895726f63fe740d00365233e4f74e59d4f5670dde41bef51fac3e30c",
+    "purpose": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 466,
+    "start": 0,
+    "end": 2409,
+    "sha256": "e0e4f2c7b2741ddada8ff22f78ce2fb77d249e93ee67eb185481f255a78827f7",
+    "purpose": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 467,
+    "start": 449,
+    "end": 2098,
+    "sha256": "cac37a2abfcbf378f4d077641e55d9b3cb99fc5fef4d9dc5760f40c427265c91",
+    "purpose": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 468,
+    "start": 0,
+    "end": 1578,
+    "sha256": "7960a4ae20eaed4a04f1ff6d7b26ca1ecc71a50fa9e304957e7e851a3a12412f",
+    "purpose": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 509,
+    "start": 1403,
+    "end": 2936,
+    "sha256": "c7147ab574b02fa5bd29a475bbd72a8a704783d194c0e1f0ab963471816f62b7",
+    "purpose": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 511,
+    "start": 3774,
+    "end": 5009,
+    "sha256": "8d685a6cd22a584d18370069ca29fac44fb930b55cec5d2095625e7a262df1c2",
+    "purpose": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 512,
+    "start": 0,
+    "end": 1663,
+    "sha256": "87727ca2fe9fe47fc7d3417da66b263891f608895ba8914eb97e1d1204c1b71b",
+    "purpose": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 513,
+    "start": 0,
+    "end": 1919,
+    "sha256": "40e4d5595f1715d1a1141b1704f0b49ea48876663bd3b2506490d6b372f2d243",
+    "purpose": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 514,
+    "start": 2319,
+    "end": 4215,
+    "sha256": "ecef518607232f0880c6bc7e65913762eeb1b0c424927b67ea8cfb13d9145395",
+    "purpose": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 549,
+    "start": 0,
+    "end": 1747,
+    "sha256": "b662a4ed569e688e2e3a7120eb91d3880f1b760bedc07f1d46e93929177a2f38",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 550,
+    "start": 1231,
+    "end": 3021,
+    "sha256": "f832a75932c44d19cdd7706055aa9a01decaf2135369fade24f4b3f446ab8d80",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 551,
+    "start": 0,
+    "end": 1468,
+    "sha256": "494931b6592a28438e3b3cc5737398d9fb2829954e1f0aeefc8b26e17625fa8d",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 552,
+    "start": 0,
+    "end": 1221,
+    "sha256": "717f4b4812aff4494a141283c80137dc6530f503b05a9037a88fe260683bbce8",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 575,
+    "start": 0,
+    "end": 1587,
+    "sha256": "56331c9f6d1af95fee22aa49df6592f90af36c7709e0b57796d924b919991fdc",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 577,
+    "start": 0,
+    "end": 2246,
+    "sha256": "55ddaa2ec164d1f6293b6320ce4c57198ed567fd7a7e1a48a7aacc8c290745e0",
+    "purpose": "Which source links survive disagreement, and how can a picture alter a test's target?",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 407,
+    "start": 0,
+    "end": 3298,
+    "sha256": "26deab4cbf36cf4d8b5e1c16948dd0bc1990df6918676469de14ba00be0abb35",
+    "purpose": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 408,
+    "start": 0,
+    "end": 1462,
+    "sha256": "c2e06b89751d3a2debfe3e175883132a3f4a5d0ab02a80359af4aa37183cf13e",
+    "purpose": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 257,
+    "start": 1053,
+    "end": 3524,
+    "sha256": "d307944d8b7dcfde8c3ec326a0a9780860a3d6d613a03223775d052348e97189",
+    "purpose": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 213,
+    "start": 0,
+    "end": 1564,
+    "sha256": "3312b41622a99e867b6de19970709ef03a6200eb486e04d378ca5c56631d9ea3",
+    "purpose": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 320,
+    "start": 0,
+    "end": 2194,
+    "sha256": "2b649d1e6dc8a5415c40ef9f46fdd4c32b32666fd398472de8e580ee37bda8c9",
+    "purpose": "Distinguish an immersive medium from the added activity and the particular learning outcome.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "multimedia",
+    "pdf_page": 321,
+    "start": 0,
+    "end": 2487,
+    "sha256": "4a2c23b6a1bb919a511bae31cf577ee66d4a00d3751aefd559c41b3c2f78cf2d",
+    "purpose": "Distinguish an immersive medium from the added activity and the particular learning outcome.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 88,
+    "start": 0,
+    "end": 2416,
+    "sha256": "fc7e7aa148dde1f2acc5f2b62642eee0a8f951d720def585b09e249fa63e9b72",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 90,
+    "start": 0,
+    "end": 3209,
+    "sha256": "5ecd96abdf6e630871b8f0495bab03cb3c44080b89ed0116cf3183a720b26a4f",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 114,
+    "start": 0,
+    "end": 2383,
+    "sha256": "39be2aedb99ad3c2611091965cb6e334eccb8892189027d4dbd041d6fd04851e",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 121,
+    "start": 266,
+    "end": 2920,
+    "sha256": "e78c39e0abea66a63c44103af9132faf1989689a1ef68f830459340ec7ce1aac",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 127,
+    "start": 0,
+    "end": 3121,
+    "sha256": "94bd8feb957d91822759f553e0eb27e789c7814509361477c8ead68cd2a44ef4",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 128,
+    "start": 0,
+    "end": 3082,
+    "sha256": "fca31ea15f20c7718557536905ef517ec7a62eea6fe0ca863d451fd961eb2a70",
+    "purpose": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 147,
+    "start": 0,
+    "end": 1522,
+    "sha256": "320c6c75ba6beb5887f2c1c7e793c820b6464b94708d467815c44ced5bd8ff28",
+    "purpose": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 191,
+    "start": 0,
+    "end": 2841,
+    "sha256": "412b53de0b1eb8abb1abc14381dfa519dee86b679d69be714c9bb950986760d0",
+    "purpose": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 192,
+    "start": 0,
+    "end": 1216,
+    "sha256": "9435352e14beddc657f4704b4b49179a9572702e4c46e055e8ad08e8465354fc",
+    "purpose": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 199,
+    "start": 0,
+    "end": 3054,
+    "sha256": "194c5c6a2a9255b9a876815fbcd1d96355467503b58e6903d7f9db9ddcb147b4",
+    "purpose": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 211,
+    "start": 0,
+    "end": 3157,
+    "sha256": "6e047ba62451ccb6a43eda0ef473277f740f49c3881256e0eb2978aac37036c7",
+    "purpose": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 224,
+    "start": 0,
+    "end": 2814,
+    "sha256": "64e6f6e5efc0d26fa0736bccf8c21016c9a0205d70b59b86a0112923ba0137c1",
+    "purpose": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 253,
+    "start": 0,
+    "end": 2413,
+    "sha256": "31e7d34d5a1205f5e0dd9dc94276fd10f58546f1ded8029fb6cb09a149bb0e2c",
+    "purpose": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 254,
+    "start": 0,
+    "end": 2878,
+    "sha256": "84e377096ba3ac75f014bba0d6ec448ab05074f55c999dad0a74e4c9b5dfa06e",
+    "purpose": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 271,
+    "start": 0,
+    "end": 2948,
+    "sha256": "6dc0317b835eb1e51d1df817f1d303930c89fda3e9b4b06de94c6f89d60d31e9",
+    "purpose": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 281,
+    "start": 0,
+    "end": 2791,
+    "sha256": "8d9f00c76b151fcc7dc2bff085f1cc376f6d17f75203012427e411812d7d3089",
+    "purpose": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 295,
+    "start": 0,
+    "end": 3153,
+    "sha256": "d3aecf8fcf9d275e79bffa63efad5b173d7d6d1968f62f70111a4ff8898c4f43",
+    "purpose": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 305,
+    "start": 0,
+    "end": 2567,
+    "sha256": "ce79c3f1fe46c5fadfceb23a687a7467ed695bf28426c51b36363dceb7e27165",
+    "purpose": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 306,
+    "start": 0,
+    "end": 2773,
+    "sha256": "6eeadce6e82775e5bd3c045122f42bfb2ab9017e8933ab821b91a51d544c0fa7",
+    "purpose": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 307,
+    "start": 0,
+    "end": 2957,
+    "sha256": "65c632317927cfbac504d32096be7907ab50643979d3dd1bb81a9ab69bbb4631",
+    "purpose": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 321,
+    "start": 0,
+    "end": 3288,
+    "sha256": "0b502669a821f016138def10d069de8827745ef2e47e3c69fd0e396e166a96fa",
+    "purpose": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 322,
+    "start": 0,
+    "end": 2787,
+    "sha256": "c9067ed6fc40acab2dafce345a9e204209fc4f458add5783c0a65ffba4ef5f23",
+    "purpose": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 333,
+    "start": 0,
+    "end": 2682,
+    "sha256": "0723ae89316ce1b49c138bf9bdb787fc057d017f36b61663a935d7d3b3c367e0",
+    "purpose": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 340,
+    "start": 0,
+    "end": 1857,
+    "sha256": "6c714869201e2e17d8fa3381ebe5401c5a97ec09af076ae1163ed8587ab5ea9e",
+    "purpose": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 341,
+    "start": 30,
+    "end": 3131,
+    "sha256": "f30d7910fcefdf2e366b0259d61b7fe8639dd690309d31212805a70142e07463",
+    "purpose": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 323,
+    "start": 0,
+    "end": 1248,
+    "sha256": "2f525df3796f724b417198e4ac51bab1f599df8752e54e31d019f9c58934d9f3",
+    "purpose": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 337,
+    "start": 22,
+    "end": 3223,
+    "sha256": "fd4b823058f47878051ce512c90e56b4e7f374c55edee5b4323ca36941a2dfbf",
+    "purpose": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 338,
+    "start": 10,
+    "end": 2692,
+    "sha256": "ef23a7913589427cefcd742f79290f059596dc9d1c2f07ba5c5b742eb297cc33",
+    "purpose": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 345,
+    "start": 7,
+    "end": 2793,
+    "sha256": "905d8c75b024fa04fd754316fb82c641c7531c4eaf01219527a48e79821117e8",
+    "purpose": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 346,
+    "start": 4,
+    "end": 2217,
+    "sha256": "95ca41113b0977efdc1eeb549bcb18ef5d33f7d7cf87399a609b08683623bc04",
+    "purpose": "Check the actual objections to isolated tests and the distinction between selecting a task and executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "complex",
+    "pdf_page": 350,
+    "start": 8,
+    "end": 1877,
+    "sha256": "2f0f4bb74890ffd6a68d2bfb0f0d400caf926fefbbb50831d43abddd9a85fdff",
+    "purpose": "Check the actual objections to isolated tests and the distinction between selecting a task and executing it.",
+    "review_date": "2026-12-27",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
   }
 ]

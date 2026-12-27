@@ -17,8 +17,7 @@ The volume moves from foundations and theories through presentation principles, 
 
 ## Decision Rules & Judgment
 
-**Attribution boundary:** source concepts and reported findings are paraphrased, not quotations. Recommendations addressed to this AI skill, hypothetical learner signals, accessibility safeguards, and delivery choices are proposed designs unless explicitly identified as a book method or case. They are not independently validated effects.
-
+The chapter reports are paraphrases. Keep the comparison activity and the measured outcome attached to each finding. Using those findings to choose an accessible format, draw a diagram, or offer an interactive page is a design decision for this skill. Evidence about the original display leaves the effect of the new one open.
 
 ### Select a representation for a learning need
 
@@ -36,6 +35,16 @@ The volume moves from foundations and theories through presentation principles, 
 | Address visual-channel demands: 20, Castro-Alonso and Sweller | Spoken explanation with graphics can distribute processing under suitable conditions | Information must be useful. Long, unreviewable speech can add transient demands; self-pacing changes effects (PDF285) |
 | Prevent loss of dynamic information: 21, Jiang and Sweller | Transient information may be difficult to hold across successive states | Permit pauses, replay, segmentation, or static comparisons; “more natural” animation does not replace observed outcomes (PDF290) |
 
+### When the second picture has done its job
+
+A person moves steadily while a velocity–time trace runs horizontally above zero. Reading the line as stillness mistakes a graph for a scene. A downward slope need not mean backward travel either. In Ainsworth’s example the moving figure can constrain a mistaken reading only if the learner connects the figure to the graph. The same figure can invite expectations about friction absent from this simulation. The extra display can introduce an error even as it helps to correct another (Ch. 12, PDF182).
+
+Constraining a reading is one reason to keep two views. Others include supplying information missing from one view or learning to recognize an invariant across representations. DeFT predicts expertise reversal particularly for the first function. A fluent graph reader may have outgrown the moving figure. The work of relating several graphs can still be the object of learning (PDF182).
+
+In the wiring studies Kalyuga reviews, novice technical trainees benefited from explanations placed in the diagrams. Performance converged with experience. Later the more experienced trainees learned new circuits more efficiently with diagrams alone. These observations follow development over time. Comparisons between groups with different backgrounds cannot by themselves locate that transition for a particular person. Where few elements must be handled together the pressure on capacity that motivates the prediction can be slight (Ch. 13, PDF195, PDF199).
+
+A way to decide what to remove is to ask which **kind of step** the learner can justify. In Renkl’s account the next analogous step of that kind can become theirs to complete. Other steps may still deserve models. In the statistics examples the story stays nearly identical while the solution structure changes. In another comparison two solutions reach the same answer and the explanatory task is to identify when the shorter one works (Ch. 18, PDF257).
+
 ### Do not drop Chapter 14's boundaries
 
 Table 14.1 (printed p195/PDF216) was checked visually. Much evidence concerns university students, short materials, and near-term tests; it does not directly establish equivalent benefits in sustained courses or AI dialogue. Listed conditions describe circumstances where effects are more likely, not a logical conjunction required in every case.
@@ -46,19 +55,53 @@ Table 14.1 (printed p195/PDF216) was checked visually. Much evidence concerns un
 - **Spatial contiguity:** complex material and an absence of learner-managed integration can increase the need for external support.
 - **Temporal contiguity:** low prior knowledge, complexity, system pacing, and larger spoken segments affect results.
 
+A label that supplies a missing referent and an entire script that repeats the narration make different demands. The spatial principle presumes that the separated sources need one another. Brief or partial overlap with speech can help. The optimal extent depends on learner and format (Ch. 14, PDF213).
+
+A revealing exception comes from immersive media. In one comparison, text and text with audio both supported retention better than audio alone. The groups did not differ significantly on transfer. A separate biology experiment found benefits of pre-training for retention, transfer and self-efficacy in immersive VR, with no significant effect detected in the video condition. Presence may increase motivation, yet processing demands can absorb the capacity needed to learn. Distinguish the method, the medium and the outcome before borrowing a rule across settings (Makransky, Ch. 24, PDF320–321).
+
+### What disappears when motion becomes easier to follow?
+
+When a piano key moves, follow its contact with the whippen, then the jack, the hammer and eventually the string. Less conspicuous movements can escape notice while the most conspicuous ones keep winning attention, even on replay. Lowe, Schnotz and Boucheix describe distributing simultaneous events across time so that neighboring interactions become available for assembly into a causal sequence (Ch. 26, PDF336, PDF341).
+
+Now the weakness of the simplification appears. Someone may follow each pair and still miss how the hammer and damper sequences work together. Scores for the mental model improved against a comprehensive display but remained modest in one study. A hybrid retained the surrounding mechanism in a visually subdued form. The comparison with all three displays found similar gains for the hybrid and the isolated presentation over the comprehensive version. It gives no basis for always choosing the hybrid (PDF341–342).
+
+In an explanation of the Doppler effect, drawing the diagrams during the explanation helped relative to seeing them already finished. The visibility of the instructor’s drawing hand mattered in one series, while other work found benefits without it. Gaze and pointing can direct fixations without improving performance. A first-person view helped with complex circuit assembly in a comparison where the simpler circuits showed no corresponding advantage (Fiorella, Ch. 41, PDF509, PDF511–513).
+
+In a five-part lesson on the kidney, writing explanations between segments yielded better transfer than drawing or watching again. All groups had seen diagrams. The advantage was strongest where the diagrams were drawn as the instructor explained them. The opportunity to copy may have reduced the need for learners to organize what they saw. That interpretation remains a hypothesis about this task. The comparison leaves open the value of drawing when a learner has to invent a representation (PDF514).
+
+**Design for a shared explanation.** After isolating a contact, return to a view where both sequences move together. Let the learner indicate which other event would have to change if that contact failed. An animation generated for the occasion needs a defensible model of those dependencies before its motion can count as evidence for the answer.
+
 ### Generation, inquiry, and interaction depend on the activity
 
 **28, Fiorella and Mayer:** generative activities include verbalizing, visualizing, and enacting that support organization and integration, rather than visible busyness as a substitute for processing. **29, Adesope, Nesbit, and Sundararajan** address mapping; **30, Leutner and Schmeck** address drawing; **31, Leopold** addresses imagination. These are not one universal rule that more output means more learning.
+
+**29, Adesope, Nesbit and Sundararajan.** A mapper has to select information for a purpose, organize its gist and decide how to express the relation between nodes. Direction matters. The reported advantage of mapping is smaller against a comparison that also requires generating text. Comparison tasks vary with age group, and the direct evidence contrasting solo and collaborative mapping is limited (PDF375, PDF377).
 
 Retain Chapter 30's counterexample: in a particular scientific-text study, provided pictorial summaries could support transfer better than self-generated summaries (PDF383). Producing a drawing can compete with comprehension demands. Do not require every novice to draw merely because generation can be beneficial; equally, this study does not establish that supplied pictures always outperform drawing.
 
 **32, Chi: self-explanation and ICAP.** Self-explanation generates inferences and connections rather than merely paraphrasing; Chi distinguishes it from a formally complete explanation intended for someone else (PDF402, printed p381). ICAP's distinctions among passive, active, constructive, and interactive engagement concern cognitive activity and observable indicators. Selecting a menu explanation differs from producing one; interaction is not click frequency. See PDF405 and PDF410. Arbitrary rules or material requiring major changes of perspective can limit self-explanation's usefulness; insufficient knowledge may call for demonstration. For this skill, not requiring complete verbalization and not counting AI-generated explanations as the learner’s construction are design constraints, not results of an AI trial in this chapter.
 
+A highlight can mark what has drawn attention. An explanation may add an inference absent from the lesson. For interaction in the strong ICAP sense, both peers generate contributions and can work on what the other has offered. These observable modes are imperfect signs of the processes underneath. The theory predicts differences across modes, but gives little basis for choosing between two constructive activities with different demands, time costs or opportunities (PDF407–408).
+
+**In this conversation**, look for the specific inference that the user extended, rejected or repaired. Several alternating messages can amount to choosing among suggestions the assistant supplied. If the record ends there, leave the learner’s independent inference open.
+
 **33, de Jong: guided inquiry.** Constraints, prompts, heuristics, scaffolds, and direct information can support different processes. Freely manipulating a simulation is not automatically effective inquiry. Associations between reported inquiry frequency and achievement do not isolate causation (PDF418). Letting a user change a meaningful condition, observe results, and develop an explanation is a proposed AI adaptation, not an established effect.
+
+In the Go-Lab examples a hypothesis scratchpad supports formulating a conjecture, while a timeline can support reflection on how the investigation went. A constraint can initially reduce the number of variables open to change. Choose the help according to where inquiry is breaking down. The simulation comparisons summarized here found an advantage over other instruction for knowledge acquisition and broadly comparable outcomes for inquiry skills. Adding guidance helped on both outcomes (PDF416–417).
 
 **34, Johnson and Marraffino: feedback.** Explanatory feedback may help novices beyond correct/incorrect signals, but learners must process it; excessive information can add demands. Random clicking until correct can bypass learning. Connect feedback to the actual response and next action rather than issue identical praise (PDF428).
 
 **35, Scheiter: learner control.** Control of sequence, pacing, or content does not guarantee good choices. Monitoring accuracy, prior knowledge, and choice costs matter. Preference and immediate performance are not learning outcomes (PDF444). **36, Zhang and colleagues: cognitive load self-management** concerns explicitly teaching learners to manage poorly designed materials; the chapter focuses especially on split attention and spatial contiguity (PDF451). The skill’s adaptation is to teach those strategies before transferring responsibility, not to infer that unguided choice suffices.
+
+Deciding when to tackle a harder task requires a judgment about the last one. Inaccurate monitors can fare better when difficulty choices are restricted. One proposed division of labor gives the system responsibility for narrowing the range and lets the learner choose within it. Treat that division as a design question. A preference for choosing establishes little about the accuracy of the underlying self-assessment (Ch. 35, PDF444, PDF448).
+
+### The step a tutor can miss
+
+The equation −x = b belongs to the family ax = b. A novice must recognize a coefficient that has disappeared from view. SimStudent learned a separate rule for that case, and human learners also found it especially difficult. The result locates a possible source of difficulty. Knowing a general procedure can leave open **where** to apply it and **when** a particular form calls for it (Koedinger and Aleven, Ch. 37, PDF466–467).
+
+Across several types of study the evidence suggests a modest benefit from explanatory next-step hints on request. In an analysis of tutoring records the benefit appeared concentrated at intermediate mastery. Where mastery was low, hints offered little advantage over making an attempt. The records do not settle the causal comparison. Extending this pattern to self-explanation would require further work (PDF465–466, PDF468).
+
+**AI adaptation.** Compare how the user treats −1x = b and −x = b before repeating a full solution. If the obstacle is recognizing the implicit coefficient, a cue about its location has a purpose. If they recognize it but cannot justify the next operation, work on that operation instead. This contrast suggests a question to ask. It supplies no automatic estimate of mastery.
 
 ## Worked Example: choosing SVG or HTML
 
@@ -75,7 +118,13 @@ The following is an **original, unvalidated skill design**, not a tested procedu
 
 **43, McCrudden and Van Meter:** the chapter focuses on annotated visual displays, including spatial layouts without pictures, and their processing and instructional design (PDF531). This skill judges them by the learning goal, not beauty alone. **44, Rouet and Britt:** the chapter treats comprehension of multiple written documents and their sources and relationships; it explicitly brackets broader media effects, internet search/navigation, and long-term retention and transfer (PDF542). Preserve attribution and evidence when sources conflict; cross-source synthesis is not a shared author claim.
 
+Rouet and Britt’s Panama materials make four different reading jobs visible. A report of a railway and a statement about who controlled it **complement** one another. Two mentions of a warship **repeat** information. Invoking a treaty to warrant a claim of authority is an attempt at **support**. Documents can **conflict** about a time or about whether the treaty justified an act. These are relations among statements. Identifying an offered warrant leaves its adequacy to be argued (Ch. 44, Table 44.3, PDF549).
+
+An integrated account can obscure which source made which claim. Keep track of the original speaker as well as the document reporting that speaker. A disagreement can draw attention to both. Identifying and evaluating a source, using it to interpret a statement and later recalling the attribution are distinct accomplishments. In the Irish Potato Famine task, asking for an argument from multiple texts elicited more critical essays than the other conditions in that comparison. The comparison depends on the assigned writing task as well as the source material (PDF550–552).
+
 **46, Lindner: multimedia assessment.** A test diagram may facilitate access or supply the relationship that learners were meant to construct, thereby changing the assessed construct. Higher scores need not mean more learning. Identify the target and what assistance provides (PDF583). This limits success messages and transfer claims in learning interfaces.
+
+Consider a question whose answer requires a fact supplied only by a picture and a condition supplied only by the text. Ullrich and colleagues built such items to test integration itself. Alter the wording to give away the missing fact and the same picture may serve only as a depiction. Inspect the answer options as well as the question, since either may carry the decisive information. The point of a test is a valid inference about proficiency. A higher score can accompany a less informative task (Ch. 46, PDF575, PDF577).
 
 **45, Clark: e-courses** combine presentation, practice, and feedback. The response demanded by an exercise should match its goal, and feedback should inform the next performance (PDF566). Sales figures or aggregate feedback effects in this chapter do not prove this skill effective.
 
@@ -108,12 +157,12 @@ The map preserves all chapter authors and topics. Detailed methods above derive 
 | 21 | Dayu Jiang; John Sweller | Transient information |
 | 22 | Logan Fiorella; Richard E. Mayer | Personalization, voice, image, embodiment; entry only, not default personification |
 | 23 | Logan Fiorella | Embodiment; relevance of action to content, entry only |
-| 24 | Guido Makransky | Immersion; distinguish technology, presence, and learning, entry only |
+| 24 | Guido Makransky | Immersion, presence and pre-training by medium |
 | 25 | Jeroen Janssen; Femke Kirschner; Paul A. Kirschner | Collaboration and coordination costs; no simulated evidence of a peer group |
-| 26 | Richard K. Lowe; Wolfgang Schnotz; Jean-Michel Boucheix | Animation composition; entry, not a complete design method |
+| 26 | Richard K. Lowe; Wolfgang Schnotz; Jean-Michel Boucheix | Animation composition in a piano mechanism and a limit on isolated pairs |
 | 27 | Jan L. Plass; Chris Hovey | Emotional design; entry, decoration cannot substitute for relevance |
 | 28 | Logan Fiorella; Richard E. Mayer | Generative activities; goal-based selection |
-| 29 | Olusola O. Adesope; John C. Nesbit; NarayanKripa Sundararajan | Mapping/concept maps; entry |
+| 29 | Olusola O. Adesope; John C. Nesbit; NarayanKripa Sundararajan | Concept maps and the comparison with writing |
 | 30 | Detlev Leutner; Annett Schmeck | Drawing; counterexample retained |
 | 31 | Claudia Leopold | Imagination; prior-knowledge conditions, entry |
 | 32 | Michelene T. H. Chi | Self-explanation and ICAP; priority |
@@ -121,11 +170,11 @@ The map preserves all chapter authors and topics. Detailed methods above derive 
 | 34 | Cheryl I. Johnson; Matthew D. Marraffino | Feedback; priority |
 | 35 | Katharina Scheiter | Learner control; priority |
 | 36 | Shirong Zhang; Björn de Koning; Shirley Agostinho; Sharon Tindall-Ford; Paul Chandler; Fred Paas | Cognitive load self-management; strategy entry |
-| 37 | Kenneth Koedinger; Vincent Aleven | Cognitive tutors; entry, not evidence for generative AI |
+| 37 | Kenneth Koedinger; Vincent Aleven | Cognitive tutors, hidden steps and the limits of hints |
 | 38 | Fuxing Wang; Wenjing Li; Tingting Zhao | Pedagogical agents; entry, an agent image is not evidence of learning |
 | 39 | Susanne P. Lajoie | Simulations; entry, no professional certification protocol developed |
 | 40 | Richard E. Mayer | Games; entry, not a complete game-design specification |
-| 41 | Logan Fiorella | Video; entry, return to chapter as needed |
+| 41 | Logan Fiorella | Video, viewpoint and activities between segments |
 | 42 | Jocelyn Parong | Virtual and mixed reality; entry, no device implementation in this task |
 | 43 | Matthew T. McCrudden; Peggy N. Van Meter | Visual displays; goal relevance |
 | 44 | Jean-François Rouet; Anne Britt | Multiple documents; source and task |

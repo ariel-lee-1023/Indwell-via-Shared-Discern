@@ -1,0 +1,2614 @@
+{
+  "date": "2026-12-27",
+  "purpose": "Incremental checks of selected book passages. Inherited STE guidance has no book entry.",
+  "extraction": "PyMuPDF 1.28.0, Page.get_text() per one-based PDF page, in file order. JSON object with decimal page keys and raw string values, UTF-8, ensure_ascii=False, indent=2, terminal line feed.",
+  "coordinates": "One-based inclusive line ranges from splitlines() per page, concatenated in page order. raw_start and raw_end use zero-based Unicode character offsets on that page, end exclusive. Both digests use UTF-8.",
+  "cleaning": "Remove soft hyphens, nulls and zero-width spaces. Apply NFKC, then join whitespace-separated fields with one space. Estimate cleaned tokens using bookrefs.tokens.estimate_tokens.",
+  "scope": "Initial nonoverlapping evidence reads followed by recorded verification returns, grouped by purpose. Locator searches and attached Markdown checks do not add a second layer of coverage.",
+  "budget_basis": "Published study targets in the existing fold-in profile, retained for reading alerts. Editorial body ranges are judged separately.",
+  "sources": {
+    "dialogic": {
+      "work": "Robin Alexander — A Dialogic Teaching Companion (2020)",
+      "language": "English",
+      "reference": "references/reference-alexander-dialogic.md",
+      "pdf_sha256": "e93b1235634a974b3748d3f704e25836a6644af4057d758e8267d14c73c8b236",
+      "pdf_pages": 247,
+      "markdown_sha256": "24e98c7d32f02192195f995088fa134b55e9af5f56382848430602e49d7db02c",
+      "page_json_sha256": "4aaeae0824a1fff2847739714e14606e11ab45e74b9fc5dfc74f5670bbdbb2f9",
+      "lines": 16020,
+      "output_budget": 7800
+    },
+    "learning": {
+      "work": "Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett and Marie K. Norman — How Learning Works (2010)",
+      "language": "English",
+      "reference": "references/reference-ambrose-learning.md",
+      "pdf_sha256": "89a90373268cffb800fded247597930770ac0c4527c0e97e6914877554eb5720",
+      "pdf_pages": 328,
+      "markdown_sha256": "1a2fb07ad7df1daea9079b302ff5fc026776eeeae18040a41658c1bc7965fa90",
+      "page_json_sha256": "7fd62218ed94c1e6ee4d4c1275029143ce3add20fad4d5bc994f66757583edc3",
+      "lines": 11204,
+      "output_budget": 7269
+    },
+    "awareness": {
+      "work": "Ference Marton and Shirley Booth — Learning and Awareness (1997)",
+      "language": "English",
+      "reference": "references/reference-marton-booth-awareness.md",
+      "pdf_sha256": "2cd4100ecfe4bac82d94bf8a148d35598a13eb12a455913c0f2ec437d6d4177a",
+      "pdf_pages": 248,
+      "markdown_sha256": "375a0ba6d68068be0b9a96db268b82845507b6f0a1038b7c2384f27ca0df7cf1",
+      "page_json_sha256": "f3b27fabdc3423d94a7a3e07aba0259e1c59200fc3d5b96add190d4c828a4d67",
+      "lines": 11391,
+      "output_budget": 7543
+    },
+    "multimedia": {
+      "work": "Richard E. Mayer and Logan Fiorella, eds. — The Cambridge Handbook of Multimedia Learning (3rd ed. 2022)",
+      "language": "English",
+      "reference": "references/reference-multimedia-handbook.md",
+      "pdf_sha256": "ea2529b884d7fed84ef05e76078ad872d501bdd494b3d188e1fbfd362c785a28",
+      "pdf_pages": 629,
+      "markdown_sha256": "e98940ebfe3beeaa008bf9d69d4594346a087a9beb303f8360da73206c07e71e",
+      "page_json_sha256": "744c815626d2545258150d109b63904485e1a7b2b18034d6a217870770a468f7",
+      "lines": 72511,
+      "output_budget": 13473
+    },
+    "complex": {
+      "work": "Jeroen J. G. van Merriënboer, Paul A. Kirschner and Jimmy Frèrejean — Ten Steps to Complex Learning (4th ed. 2025)",
+      "language": "English",
+      "reference": "references/reference-van-merrienboer-complex.md",
+      "pdf_sha256": "be7f2d254115cafa86cd3bad94055ab69d0e42b64f34eb473069fdf0030f32df",
+      "pdf_pages": 462,
+      "markdown_sha256": "755eedcdde29a1d0c41ba4a3e60c036da5b73435be82013992733a4c5b6150d7",
+      "page_json_sha256": "e0a366d4bd621b09e5794beddc7741686e72a46b7d11d336d8108132505a4bed",
+      "lines": 26782,
+      "output_budget": 9300
+    }
+  },
+  "reads": [
+    {
+      "source": "dialogic",
+      "start": 1108,
+      "end": 1151,
+      "tokens": 759,
+      "reason": "Follow a classroom exchange through its moves and competing interpretations.",
+      "pdf_page": 26,
+      "page_lines": [
+        17,
+        60
+      ],
+      "raw_start": 33,
+      "raw_end": 3116,
+      "raw_sha256": "d5f12280890da602e4385b8f4b13d4aefa245083f95a8d07454af4bf07aedd74",
+      "normalized_sha256": "fc8abaf9ae914347dd6de0a21d4c601364ab69b800d1d39e6526b90c54ce428b"
+    },
+    {
+      "source": "dialogic",
+      "start": 1165,
+      "end": 1219,
+      "tokens": 625,
+      "reason": "Follow a classroom exchange through its moves and competing interpretations.",
+      "pdf_page": 27,
+      "page_lines": [
+        14,
+        68
+      ],
+      "raw_start": 26,
+      "raw_end": 2584,
+      "raw_sha256": "99df6b223ad7689683a08e73250e1e767c66c8262cd1a0cbb120b3069a78600f",
+      "normalized_sha256": "7ab7ce76cf41f2f4be95cbd8538092239939a9bcd63974b0f696053b54c46e4d"
+    },
+    {
+      "source": "dialogic",
+      "start": 1233,
+      "end": 1276,
+      "tokens": 703,
+      "reason": "Follow a classroom exchange through its moves and competing interpretations.",
+      "pdf_page": 28,
+      "page_lines": [
+        14,
+        57
+      ],
+      "raw_start": 26,
+      "raw_end": 2886,
+      "raw_sha256": "063cb3e788b1b5d864655f711311363bf22ea8ff33ecb62c949f9830783fac83",
+      "normalized_sha256": "6f1aa1f9fa3f0bc4aee7703c7ef297f887d353fb18054124942f396231d03a91"
+    },
+    {
+      "source": "dialogic",
+      "start": 1298,
+      "end": 1341,
+      "tokens": 725,
+      "reason": "Follow a classroom exchange through its moves and competing interpretations.",
+      "pdf_page": 29,
+      "page_lines": [
+        22,
+        65
+      ],
+      "raw_start": 42,
+      "raw_end": 2989,
+      "raw_sha256": "2da88a74bbc50bf97216f71266f7e5441e55163dfa565dbc870f4995cc79b836",
+      "normalized_sha256": "9af06ca87920c5b0e251e2b1586850f0b445b95442d0a17598470e9df040b866"
+    },
+    {
+      "source": "dialogic",
+      "start": 3687,
+      "end": 3727,
+      "tokens": 658,
+      "reason": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+      "pdf_page": 65,
+      "page_lines": [
+        18,
+        58
+      ],
+      "raw_start": 38,
+      "raw_end": 2715,
+      "raw_sha256": "4a07df21dd47b2f3553d5b548cf7cbdca40994cade9ea0f9795516910d9613be",
+      "normalized_sha256": "b8d1f18dc690f24e09333f52cdde7307744a3943ccd3dfbd4456298553e5c969"
+    },
+    {
+      "source": "dialogic",
+      "start": 9452,
+      "end": 9498,
+      "tokens": 727,
+      "reason": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+      "pdf_page": 152,
+      "page_lines": [
+        23,
+        69
+      ],
+      "raw_start": 48,
+      "raw_end": 3004,
+      "raw_sha256": "80a1ff01db6a60f3bfa5c85e68550d6aacea5dd0bf289b59247378b54a75da61",
+      "normalized_sha256": "94eb8af0b307d053ca0728409bd9367151a01e5c21614697322e806c3a6cc760"
+    },
+    {
+      "source": "dialogic",
+      "start": 10027,
+      "end": 10074,
+      "tokens": 765,
+      "reason": "Separate rights to speak from influence, exchange rate from progress, and an open form from actual reasoning.",
+      "pdf_page": 160,
+      "page_lines": [
+        20,
+        67
+      ],
+      "raw_start": 43,
+      "raw_end": 3152,
+      "raw_sha256": "e0d5df1a1d5117480528d81dfc43713d9089bee46a289cf158e86fd96eb2e238",
+      "normalized_sha256": "956b367f71f36e19e0c0b658464685f79a64a8f18fb60f9082641cee40be32d6"
+    },
+    {
+      "source": "dialogic",
+      "start": 3745,
+      "end": 3778,
+      "tokens": 607,
+      "reason": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+      "pdf_page": 66,
+      "page_lines": [
+        18,
+        51
+      ],
+      "raw_start": 60,
+      "raw_end": 2525,
+      "raw_sha256": "fc223a36c6d9b0f066a781d40691dc67c8b4ac909b23481f9a5ec6da031cf9af",
+      "normalized_sha256": "235cf3f656df7c424d0f4ac28bfe58c1aa2a5fe9c62933c73d91dc11f372ce3d"
+    },
+    {
+      "source": "dialogic",
+      "start": 10549,
+      "end": 10591,
+      "tokens": 634,
+      "reason": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+      "pdf_page": 168,
+      "page_lines": [
+        18,
+        60
+      ],
+      "raw_start": 34,
+      "raw_end": 2617,
+      "raw_sha256": "9b8a59a33a715a4e59ffdb89610b4daf83548c526cb73765d5dbf4db496f34c6",
+      "normalized_sha256": "9b0fe51418383ef3c3744b08da3487a63610df1bd7d985f2b7e8f9c2bafe991e"
+    },
+    {
+      "source": "dialogic",
+      "start": 10687,
+      "end": 10731,
+      "tokens": 621,
+      "reason": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+      "pdf_page": 170,
+      "page_lines": [
+        26,
+        70
+      ],
+      "raw_start": 53,
+      "raw_end": 2586,
+      "raw_sha256": "f5f6e54c0baad396649b5ed7e23442975189c219c478fc876dd6e3e2f5838444",
+      "normalized_sha256": "7aa6948c034f638326ce1552f4048051d9bfa89eb15f7e0499078a05b08981a8"
+    },
+    {
+      "source": "dialogic",
+      "start": 11659,
+      "end": 11704,
+      "tokens": 830,
+      "reason": "Track the limit of pupil voice, criteria for argument, unplanned intervention and trace-based review.",
+      "pdf_page": 183,
+      "page_lines": [
+        30,
+        75
+      ],
+      "raw_start": 61,
+      "raw_end": 3431,
+      "raw_sha256": "fd7e8606f6f0d5d9d105d406fd99e50d6ad8fcd56e93f9ecb042add57b013f04",
+      "normalized_sha256": "9b820cc1ec54ec088997897f32e5be4a19b1563796252ee48b5000c1e82ea11f"
+    },
+    {
+      "source": "dialogic",
+      "start": 7818,
+      "end": 7863,
+      "tokens": 817,
+      "reason": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+      "pdf_page": 127,
+      "page_lines": [
+        23,
+        68
+      ],
+      "raw_start": 47,
+      "raw_end": 3362,
+      "raw_sha256": "1e027aa126819ea4cb249317d5495160f4a3f3145357a05fe9facc892336760e",
+      "normalized_sha256": "7b3ec91edd2cfeec81dc95a578c511c7970399d0e30bbc0205c46511a7f0f22e"
+    },
+    {
+      "source": "dialogic",
+      "start": 7880,
+      "end": 7921,
+      "tokens": 721,
+      "reason": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+      "pdf_page": 128,
+      "page_lines": [
+        17,
+        58
+      ],
+      "raw_start": 36,
+      "raw_end": 2965,
+      "raw_sha256": "51b6ffacede0df428d4a93990ceadac54dc00aa940ce3250f55e9ce0139da203",
+      "normalized_sha256": "b81ab20e7bc31733d2b03ebf0940dfb8c00ad3a059e8c987d51e5e8d7085bfa9"
+    },
+    {
+      "source": "dialogic",
+      "start": 7935,
+      "end": 7977,
+      "tokens": 714,
+      "reason": "Identify exceptions to generic response moves and the basis of a teacher's follow-up choice.",
+      "pdf_page": 129,
+      "page_lines": [
+        14,
+        56
+      ],
+      "raw_start": 28,
+      "raw_end": 2931,
+      "raw_sha256": "03ceb2ff25dc5abfa04b5530296575d975e79897b8691aa49e000d00824c99b1",
+      "normalized_sha256": "f62bd43c89383bde2d20c41a810e884ec27acd33003d2c22a8faef85ca2a4129"
+    },
+    {
+      "source": "dialogic",
+      "start": 10848,
+      "end": 10882,
+      "tokens": 552,
+      "reason": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+      "pdf_page": 172,
+      "page_lines": [
+        36,
+        70
+      ],
+      "raw_start": 108,
+      "raw_end": 2352,
+      "raw_sha256": "ead85bd8d0b510696ed4800c51828f8b9e47cb74b897a0498915b68b8f4d338f",
+      "normalized_sha256": "a498fce5aceeaa1e57134330d9aa5dbeb5f699782df242a0f0c2f914c542d054"
+    },
+    {
+      "source": "dialogic",
+      "start": 10913,
+      "end": 10958,
+      "tokens": 537,
+      "reason": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+      "pdf_page": 173,
+      "page_lines": [
+        20,
+        65
+      ],
+      "raw_start": 44,
+      "raw_end": 2241,
+      "raw_sha256": "1c42884cff48cc61a011d19c7a223e38c89fb8315c75e3d771b3fc8fa1570307",
+      "normalized_sha256": "8fe3c2b2326aa7a99f2592d4eb82aa27315ec043e587fb6cd86278f7cf610394"
+    },
+    {
+      "source": "dialogic",
+      "start": 10982,
+      "end": 11026,
+      "tokens": 608,
+      "reason": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+      "pdf_page": 174,
+      "page_lines": [
+        24,
+        68
+      ],
+      "raw_start": 63,
+      "raw_end": 2541,
+      "raw_sha256": "2083ef3a54ea2c8613ea88e30363af2419f902cf8e3728a2e6711bcf3ff659a0",
+      "normalized_sha256": "c4b93c4ca4fff58e85889a8ad4d060b0663cb35ec984100df73a95ac698ac3fb"
+    },
+    {
+      "source": "dialogic",
+      "start": 11051,
+      "end": 11075,
+      "tokens": 288,
+      "reason": "Check the argument tool's attribution, kinds of challenge, use beyond a lesson script and safeguards for participation.",
+      "pdf_page": 175,
+      "page_lines": [
+        25,
+        49
+      ],
+      "raw_start": 48,
+      "raw_end": 1226,
+      "raw_sha256": "f4da8c646953e39a89a1b64ab988a7bace07bf1eba0bbb2e62c546fa2c0ee67c",
+      "normalized_sha256": "064ca614daf67eff8aaf2a86a9d3835cb1cdb6f9929d1592b99debd24c0b1de7"
+    },
+    {
+      "source": "learning",
+      "start": 946,
+      "end": 980,
+      "tokens": 523,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 42,
+      "page_lines": [
+        1,
+        35
+      ],
+      "raw_start": 0,
+      "raw_end": 2128,
+      "raw_sha256": "ed5043bf3e1c43d96ad4cbedd593ad7aa76e2fbff27711461f77a832b3b6b6e9",
+      "normalized_sha256": "98af1f0b3501f49ba48ae2bd45149f6e2b735326c7a766b2bcc0e4b91312c039"
+    },
+    {
+      "source": "learning",
+      "start": 981,
+      "end": 1015,
+      "tokens": 528,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 43,
+      "page_lines": [
+        1,
+        35
+      ],
+      "raw_start": 0,
+      "raw_end": 2150,
+      "raw_sha256": "172d676915175c2fa6f34e923d1d78a77ef5e7d94e91f0e6906af32e5ed0d878",
+      "normalized_sha256": "f0fe60cc6fe0de48fe1fd1dc6624a04b1aa3475ccf62fc63b6ba34d40c1c6a9a"
+    },
+    {
+      "source": "learning",
+      "start": 1016,
+      "end": 1047,
+      "tokens": 469,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 44,
+      "page_lines": [
+        1,
+        32
+      ],
+      "raw_start": 0,
+      "raw_end": 1918,
+      "raw_sha256": "f5ce33975174295101d5f8f99d78046903f5903cdf04cd1a1297ef9fce1749c7",
+      "normalized_sha256": "8beed2f3e16a27bfc6d67dc259b2600e5a7de44a7bbe78a787a5e10d15366141"
+    },
+    {
+      "source": "learning",
+      "start": 2012,
+      "end": 2044,
+      "tokens": 488,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 75,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1989,
+      "raw_sha256": "8e354b4244bc6600d3f27c18dde63fe958faf63e4278e67cfbec0468d42fb47f",
+      "normalized_sha256": "5aebf30e68d9afc8d388bceaca5fac3b43cb6521f1e03d2930b9c800b8ba5e3e"
+    },
+    {
+      "source": "learning",
+      "start": 2045,
+      "end": 2067,
+      "tokens": 266,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 76,
+      "page_lines": [
+        1,
+        23
+      ],
+      "raw_start": 0,
+      "raw_end": 1089,
+      "raw_sha256": "d74fcaab2bb277b6b4b8aebbdbbe15579ca21a64f8d70c994e1d9fa7c03339e7",
+      "normalized_sha256": "2bde35d8bc913cece252cc1b1c97da0ab536db44ae70ca94ab8c18bb876e1ccf"
+    },
+    {
+      "source": "learning",
+      "start": 2068,
+      "end": 2102,
+      "tokens": 540,
+      "reason": "How does prior activation depend on the relevance and organization of what comes to mind?",
+      "pdf_page": 77,
+      "page_lines": [
+        1,
+        35
+      ],
+      "raw_start": 0,
+      "raw_end": 2189,
+      "raw_sha256": "0969925ec8b70893a090f167e63fe6a6446056fd605444fdd5c8a8a02c12f0cd",
+      "normalized_sha256": "bd6df5708a5ee5f83a558a3870a3e681dffe6b09dd551b0a6afd7950a5bc4acb"
+    },
+    {
+      "source": "learning",
+      "start": 2874,
+      "end": 2906,
+      "tokens": 482,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 102,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1961,
+      "raw_sha256": "2bb0a362e7c6e697e9ae0fc9ae3e3ee63730436478419215fd431000b3d30fdc",
+      "normalized_sha256": "7e2d5d9596595a3798bbf681e9feb9bacf579948ae88360446444b9f50bfaf7a"
+    },
+    {
+      "source": "learning",
+      "start": 2907,
+      "end": 2941,
+      "tokens": 551,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 103,
+      "page_lines": [
+        1,
+        35
+      ],
+      "raw_start": 0,
+      "raw_end": 2239,
+      "raw_sha256": "e8405f05de63e857d9bd6d34b1ab70c136f709ff4d73482948694bca9a392629",
+      "normalized_sha256": "03b42d3e6c2e5a01d8c28fd5a7fe351ab9d650634268390199e365cc1e17c668"
+    },
+    {
+      "source": "learning",
+      "start": 3008,
+      "end": 3046,
+      "tokens": 352,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 106,
+      "page_lines": [
+        1,
+        39
+      ],
+      "raw_start": 0,
+      "raw_end": 1432,
+      "raw_sha256": "58c7fab1c2ba35ab793622e6d1b2f12e7d0f0c12a20b40b9a55d9bad67491ca1",
+      "normalized_sha256": "451396e6ce7acbe96e70fb8521c79a7afb64417d7093023fb199b0c30cab1523"
+    },
+    {
+      "source": "learning",
+      "start": 3655,
+      "end": 3688,
+      "tokens": 521,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 127,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 2118,
+      "raw_sha256": "19c507dc8aa9d7a94c3b80803607069a581502fd9d92e32cc75678e6fc3e1f66",
+      "normalized_sha256": "d51f3ea42a97a7951d0d5726e252e782c85a46a189f0e94924642a2b3a07f397"
+    },
+    {
+      "source": "learning",
+      "start": 3689,
+      "end": 3722,
+      "tokens": 511,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 128,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 2091,
+      "raw_sha256": "b2ee0613ce766837ed0fc653190dbaf8a5327d748e9ca0354b21aaf606ddc5c9",
+      "normalized_sha256": "61461aeaaae2d15d63b12fd25c2dfaf246a5104700aac0caee9cf722e02fc078"
+    },
+    {
+      "source": "learning",
+      "start": 3723,
+      "end": 3755,
+      "tokens": 473,
+      "reason": "Clarify outcome and efficacy expectations and separate choosing a method from executing it.",
+      "pdf_page": 129,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1928,
+      "raw_sha256": "2e6ce002eb8dc112160a77a751eef7722439de1fe155a7ca3b2bef0d9606b6f0",
+      "normalized_sha256": "6278dbad87ff57128f650b17c7162a8d1bd639e7e8678287b6a18024166a9b8d"
+    },
+    {
+      "source": "learning",
+      "start": 4618,
+      "end": 4650,
+      "tokens": 463,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 156,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1882,
+      "raw_sha256": "c8db864fcd172ecd9a89f0a7dedd9c0c574d8a7604896aa9f4b3d78ab1f648a7",
+      "normalized_sha256": "f8b3656ae2821fd2a15979c8352b22fa2c1bf244e7159092388b3ef2f748475b"
+    },
+    {
+      "source": "learning",
+      "start": 4949,
+      "end": 4982,
+      "tokens": 500,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 166,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 2036,
+      "raw_sha256": "55393abb158c36f6735321a4dfea2b60475ed2ccc91651a298f3c7da0a1830f6",
+      "normalized_sha256": "be4be79d65f2f9e0da0f487410e418f32a42d68368d1b6deb3ae55a949bf7090"
+    },
+    {
+      "source": "learning",
+      "start": 5050,
+      "end": 5082,
+      "tokens": 497,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 169,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 2017,
+      "raw_sha256": "4abcd79b9b4eb07d85751cf7d9ce9ae97bc0684a5f48daa67596904ce2c715e7",
+      "normalized_sha256": "221b35cb922ebfc1c1a64a34977e6a721070d8fcdd040f7ce3bd03efed652ce4"
+    },
+    {
+      "source": "learning",
+      "start": 5083,
+      "end": 5113,
+      "tokens": 426,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 170,
+      "page_lines": [
+        1,
+        31
+      ],
+      "raw_start": 0,
+      "raw_end": 1729,
+      "raw_sha256": "689e381c788a91bdd7d68d80ee1e4f29d9a18e2af54195f24b261d8a2d731f2b",
+      "normalized_sha256": "f2a6fde4bb9306db7b173320e306abadd23367c5dbedb81346ad0e263fcdc279"
+    },
+    {
+      "source": "learning",
+      "start": 6125,
+      "end": 6157,
+      "tokens": 490,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 202,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1992,
+      "raw_sha256": "5915ff18c7b59a25043bfd7492992eda6f2bc453a103d258e8fd57d5627bb5b8",
+      "normalized_sha256": "35b694d3a3890040c8fa8206286089d47fc56ac0bfda96bc4d70a19ed9f45795"
+    },
+    {
+      "source": "learning",
+      "start": 6158,
+      "end": 6190,
+      "tokens": 499,
+      "reason": "When could a goal or feedback narrow performance, and what did the tone study actually measure?",
+      "pdf_page": 203,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 2034,
+      "raw_sha256": "02adddffa694b0d5fa680b430ffbcc2b45ea329020c06ea9e0000e3515fb91f9",
+      "normalized_sha256": "ac58a936bd989cb00b3842047cf99fa9e655983123c44fd4d2ef70b29e24efae"
+    },
+    {
+      "source": "learning",
+      "start": 6685,
+      "end": 6717,
+      "tokens": 475,
+      "reason": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+      "pdf_page": 220,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1933,
+      "raw_sha256": "526fe0c1b72d414b284e703884b6edf8b196058b96c05935f325d3fcb1b98906",
+      "normalized_sha256": "d2fce3d03a1554ddb9510de45381862fb306f9d2be6bbba42a5dfe742a3f8d02"
+    },
+    {
+      "source": "learning",
+      "start": 6817,
+      "end": 6851,
+      "tokens": 512,
+      "reason": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+      "pdf_page": 224,
+      "page_lines": [
+        1,
+        35
+      ],
+      "raw_start": 0,
+      "raw_end": 2083,
+      "raw_sha256": "a007493179a68c9f17b52e3ff23e819f791fcad42aecec50e657e8350b15ed4a",
+      "normalized_sha256": "98659fdca966204cb62154a6855a7e94c47d33b98619570dcc06a1b7c6387a45"
+    },
+    {
+      "source": "learning",
+      "start": 6852,
+      "end": 6884,
+      "tokens": 482,
+      "reason": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+      "pdf_page": 225,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1967,
+      "raw_sha256": "938fffc43db0c4120d0e121aca710e3bb6254e50455391062749508a1c0cdd59",
+      "normalized_sha256": "e2f2dbae847d4cf51fdfc7b3b7a0588ec52b4e61fc136ccb781954a0e88b8ee4"
+    },
+    {
+      "source": "learning",
+      "start": 6885,
+      "end": 6917,
+      "tokens": 497,
+      "reason": "Separate an initial misreading from monitoring, allocation and revision of study effort.",
+      "pdf_page": 226,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 2019,
+      "raw_sha256": "a497e179443f84e8362aa2a16d6bee3266da36bdf5b16e4dbdde70021f6f2bcf",
+      "normalized_sha256": "9bbcd8a3fdc23db1c22f5a7b351a34f0f769af2bc8f64a211d2a8a8875e0cf1c"
+    },
+    {
+      "source": "awareness",
+      "start": 3450,
+      "end": 3495,
+      "tokens": 859,
+      "reason": "How do children reach the same result while attending to different number relations?",
+      "pdf_page": 79,
+      "page_lines": [
+        1,
+        46
+      ],
+      "raw_start": 0,
+      "raw_end": 3483,
+      "raw_sha256": "53379a40e4f258cef499f11e5746b446676baced93ecd3f9c418b93c1ecf59e0",
+      "normalized_sha256": "339ae60f965b588394d463e58c0adffc99d6df804fcda3a073ca99ee8ea41d06"
+    },
+    {
+      "source": "awareness",
+      "start": 3496,
+      "end": 3538,
+      "tokens": 770,
+      "reason": "How do children reach the same result while attending to different number relations?",
+      "pdf_page": 80,
+      "page_lines": [
+        1,
+        43
+      ],
+      "raw_start": 0,
+      "raw_end": 3124,
+      "raw_sha256": "1921971568c6b1a229c1f57144be5f19f60402e955ceb3dc4ac62dea748e9473",
+      "normalized_sha256": "a57a61aa58b289bc8dafecaabca4092ab995fbe95d53b46b1832920fa3165301"
+    },
+    {
+      "source": "awareness",
+      "start": 3539,
+      "end": 3589,
+      "tokens": 646,
+      "reason": "How do children reach the same result while attending to different number relations?",
+      "pdf_page": 81,
+      "page_lines": [
+        1,
+        51
+      ],
+      "raw_start": 0,
+      "raw_end": 2636,
+      "raw_sha256": "522e4b1f60bb4400404c9a4308ec4ba5cf2fe257aa3b8855aabcf311d0e5678b",
+      "normalized_sha256": "08c1b453b8a8ae19713662604c0b0ecc07ce9262024ec625422cc3ed8f19bdbd"
+    },
+    {
+      "source": "awareness",
+      "start": 3590,
+      "end": 3636,
+      "tokens": 892,
+      "reason": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+      "pdf_page": 82,
+      "page_lines": [
+        1,
+        47
+      ],
+      "raw_start": 0,
+      "raw_end": 3618,
+      "raw_sha256": "b094d35e61fd12302a288ebfba8d0a6a8d14efee62c328b5cff7c442f0a5986d",
+      "normalized_sha256": "f57319f6952e7213393ff6d06a75d50efa41ff84574978a872cf71b10beab176"
+    },
+    {
+      "source": "awareness",
+      "start": 3637,
+      "end": 3660,
+      "tokens": 412,
+      "reason": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+      "pdf_page": 83,
+      "page_lines": [
+        1,
+        24
+      ],
+      "raw_start": 0,
+      "raw_end": 1673,
+      "raw_sha256": "d697c95c6d14cc86d6a3eebcc3b01d2c2a2870624564be7af56e4922c4a2f7e8",
+      "normalized_sha256": "f57884fd5ce8ac61622a6ff99245cb5e4ad1d30a327a94cbbe0add7b9c5e4dd8"
+    },
+    {
+      "source": "awareness",
+      "start": 4199,
+      "end": 4243,
+      "tokens": 564,
+      "reason": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+      "pdf_page": 94,
+      "page_lines": [
+        1,
+        45
+      ],
+      "raw_start": 0,
+      "raw_end": 2305,
+      "raw_sha256": "3334c1583ddde4a129e31dfadfc779af6fcd62dfff3488fa419f8431fac745d3",
+      "normalized_sha256": "556d2a208e372e6a2ff313c2660f9d2250987e04f848f834b61960458e1528b9"
+    },
+    {
+      "source": "awareness",
+      "start": 4244,
+      "end": 4271,
+      "tokens": 458,
+      "reason": "Find the limit of a finger-based explanation and the point at which a particle image changes meaning.",
+      "pdf_page": 95,
+      "page_lines": [
+        1,
+        28
+      ],
+      "raw_start": 0,
+      "raw_end": 1863,
+      "raw_sha256": "8a377d4a1b56168b99b0735f43d6d4a3acea1b94a40223fe25f2e1147182bc3d",
+      "normalized_sha256": "7fbe65a5697d392668e820a9dfc6e62284534e8f1559334665446bcb82c42259"
+    },
+    {
+      "source": "awareness",
+      "start": 6763,
+      "end": 6806,
+      "tokens": 796,
+      "reason": "How does a researcher retain context when comparing excerpts across accounts?",
+      "pdf_page": 145,
+      "page_lines": [
+        1,
+        44
+      ],
+      "raw_start": 0,
+      "raw_end": 3230,
+      "raw_sha256": "7e12a0edb6b5c84e8d6aa7eb8c8e46fc289d7b179b4e914aeaf171d58e844722",
+      "normalized_sha256": "b17814d468ef9d7313c76d2a2551befcd1b9ca72b45afd3ca7fc883f4292975d"
+    },
+    {
+      "source": "awareness",
+      "start": 6897,
+      "end": 6941,
+      "tokens": 852,
+      "reason": "How does a researcher retain context when comparing excerpts across accounts?",
+      "pdf_page": 148,
+      "page_lines": [
+        1,
+        45
+      ],
+      "raw_start": 0,
+      "raw_end": 3454,
+      "raw_sha256": "74638fffb4c27cb7d67ab15e13f7bcd7769e2079296415ad9b0213e2d4a3924a",
+      "normalized_sha256": "6911fa7649d1937e2519d7c892933eeaab1915d133fc5091785308d8cfd1302a"
+    },
+    {
+      "source": "awareness",
+      "start": 6942,
+      "end": 6988,
+      "tokens": 893,
+      "reason": "How does a researcher retain context when comparing excerpts across accounts?",
+      "pdf_page": 149,
+      "page_lines": [
+        1,
+        47
+      ],
+      "raw_start": 0,
+      "raw_end": 3620,
+      "raw_sha256": "2603bf17454e721204c5ed43860c2f0e39efa6e26e9db253a2fb257aa70b3b44",
+      "normalized_sha256": "d2a6b005d9560ba99dcb74a557821b878d5c16e7e6aaf6a0725790d589ba615f"
+    },
+    {
+      "source": "awareness",
+      "start": 8599,
+      "end": 8645,
+      "tokens": 889,
+      "reason": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+      "pdf_page": 186,
+      "page_lines": [
+        1,
+        47
+      ],
+      "raw_start": 0,
+      "raw_end": 3604,
+      "raw_sha256": "eb76b965f136773566a1e53eacce9dff856aa6e6c430d8d149c700b29267ed3f",
+      "normalized_sha256": "2375ceeba386ff1a0d52d13a39795525f3042e643d69755ad317f1dc74f64e75"
+    },
+    {
+      "source": "awareness",
+      "start": 8646,
+      "end": 8688,
+      "tokens": 807,
+      "reason": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+      "pdf_page": 187,
+      "page_lines": [
+        1,
+        43
+      ],
+      "raw_start": 0,
+      "raw_end": 3275,
+      "raw_sha256": "e5812df5204d2de93bc04febef51680fb37324f3abc7dfefef80de7fe6c7696f",
+      "normalized_sha256": "0b03b2691d852f645176f9eeb4bdf356b556db41876c7b3527c8bfd6e985e708"
+    },
+    {
+      "source": "awareness",
+      "start": 9744,
+      "end": 9785,
+      "tokens": 584,
+      "reason": "Can attempts to induce deep reading backfire, and how does a residual become an object of attention?",
+      "pdf_page": 210,
+      "page_lines": [
+        1,
+        42
+      ],
+      "raw_start": 0,
+      "raw_end": 2379,
+      "raw_sha256": "f66756025721edb07d8cfeb8b99109c119f86782f514c776fd3167546a18837d",
+      "normalized_sha256": "28755e036a660e1753c9cc19179d7ee8d5295f74a7bd8f2a41f30f92da11cb3f"
+    },
+    {
+      "source": "awareness",
+      "start": 9700,
+      "end": 9743,
+      "tokens": 652,
+      "reason": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+      "pdf_page": 209,
+      "page_lines": [
+        1,
+        44
+      ],
+      "raw_start": 0,
+      "raw_end": 2654,
+      "raw_sha256": "f5d943c50a091cb75b3b94af06fb1682ac804889fb33af176ef10d2a730e4e5f",
+      "normalized_sha256": "aea467f16d2e8458ebeefeba467b6b07be96c28352951af29502a6eebc01a1af"
+    },
+    {
+      "source": "awareness",
+      "start": 9786,
+      "end": 9830,
+      "tokens": 868,
+      "reason": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+      "pdf_page": 211,
+      "page_lines": [
+        1,
+        45
+      ],
+      "raw_start": 0,
+      "raw_end": 3519,
+      "raw_sha256": "d1f4bcbb8ebb9b10bd6bcefc9f87285f51e3308becfeb711911cc889d4d4de29",
+      "normalized_sha256": "64052428044c9f8c9c51d60f1e9039edd913b87ce228dbc600d7a7ce0cbfdc5c"
+    },
+    {
+      "source": "awareness",
+      "start": 9831,
+      "end": 9875,
+      "tokens": 806,
+      "reason": "Check the third-of-a-hundred problem, the meaning of the residual and what the observer did and did not establish.",
+      "pdf_page": 212,
+      "page_lines": [
+        1,
+        45
+      ],
+      "raw_start": 0,
+      "raw_end": 3271,
+      "raw_sha256": "df5345a98d130cc1c583605ccf9d378df6e64acf99ecd8882ce9326ec56e6aae",
+      "normalized_sha256": "64541f8e3ca3f61e5b9fe09e6c2985e1ab3c123d3d3872376f49546057e84f41"
+    },
+    {
+      "source": "multimedia",
+      "start": 19898,
+      "end": 19958,
+      "tokens": 787,
+      "reason": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+      "pdf_page": 182,
+      "page_lines": [
+        1,
+        61
+      ],
+      "raw_start": 0,
+      "raw_end": 3143,
+      "raw_sha256": "5a528cab36faec1f55eab09203987cdb0fc212f5adfdca4ffc97d49d1c789839",
+      "normalized_sha256": "37bfad8c81ab85fb188f63b2386806ef2cbb894bcca3dccdefedd879fa2e0eff"
+    },
+    {
+      "source": "multimedia",
+      "start": 21522,
+      "end": 21578,
+      "tokens": 702,
+      "reason": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+      "pdf_page": 195,
+      "page_lines": [
+        1,
+        57
+      ],
+      "raw_start": 0,
+      "raw_end": 2800,
+      "raw_sha256": "8b7368997182fd033a1ebb6ac4f92ac1d9323ae8a2df57fb31712e58d2c4994b",
+      "normalized_sha256": "d9436c95256f46e60db2306cb9e1ed8b13023e6455d6ef80cff73e3f77534e65"
+    },
+    {
+      "source": "multimedia",
+      "start": 22032,
+      "end": 22087,
+      "tokens": 711,
+      "reason": "Which graph errors can a second representation constrain, and when does an instructional advantage merely disappear or reverse?",
+      "pdf_page": 199,
+      "page_lines": [
+        1,
+        56
+      ],
+      "raw_start": 0,
+      "raw_end": 2842,
+      "raw_sha256": "6e722be21222bc69afaa63267c42b39613dc46f17aef14c4fe59fc5e4f96ac71",
+      "normalized_sha256": "8a95519138caa2c8902c60e9fe00a142d98d2fb31a94cd8669591047ab626cd8"
+    },
+    {
+      "source": "multimedia",
+      "start": 37813,
+      "end": 37868,
+      "tokens": 638,
+      "reason": "What operation does an animation or concept map require, and what is the relevant comparison?",
+      "pdf_page": 336,
+      "page_lines": [
+        1,
+        56
+      ],
+      "raw_start": 0,
+      "raw_end": 2551,
+      "raw_sha256": "78f9f8c1ad578e754e0bd377d453c0e4840cebb70950b16460f7d7a815e5a5cc",
+      "normalized_sha256": "338ba5ab5a8fea40d1c6413abedabb0f1b5c764b69146151889a794f5f1051d7"
+    },
+    {
+      "source": "multimedia",
+      "start": 38506,
+      "end": 38565,
+      "tokens": 623,
+      "reason": "What operation does an animation or concept map require, and what is the relevant comparison?",
+      "pdf_page": 341,
+      "page_lines": [
+        1,
+        60
+      ],
+      "raw_start": 0,
+      "raw_end": 2491,
+      "raw_sha256": "d9612f9ca4899291bcead996e96c58cac41010a47f7e9a30c3d640db1c9b91b8",
+      "normalized_sha256": "0210b50a102efd6f66f73e6282c71493661a23d15e3eb45f55b4cc97db138dc5"
+    },
+    {
+      "source": "multimedia",
+      "start": 38655,
+      "end": 38682,
+      "tokens": 297,
+      "reason": "What operation does an animation or concept map require, and what is the relevant comparison?",
+      "pdf_page": 342,
+      "page_lines": [
+        1,
+        28
+      ],
+      "raw_start": 0,
+      "raw_end": 1189,
+      "raw_sha256": "4d8ae6bcb7dd59d1ff1d81295b57dd34b47f4de30a6cc7d2649bd630b31237c2",
+      "normalized_sha256": "aed9c6f2c4ce14d2da6bd0d8348b37780e65b35fa09b22d12be08cd580a4c9b0"
+    },
+    {
+      "source": "multimedia",
+      "start": 42352,
+      "end": 42393,
+      "tokens": 510,
+      "reason": "What operation does an animation or concept map require, and what is the relevant comparison?",
+      "pdf_page": 375,
+      "page_lines": [
+        1,
+        42
+      ],
+      "raw_start": 0,
+      "raw_end": 2040,
+      "raw_sha256": "8620c92376d8d53d660ac35691cdc1e8ce14ae363ce154bc5606078ca34b6600",
+      "normalized_sha256": "26075280e2508e164df9e1cdb2bec7030494523d546c4fd4bba9c90d70082653"
+    },
+    {
+      "source": "multimedia",
+      "start": 42650,
+      "end": 42688,
+      "tokens": 529,
+      "reason": "What operation does an animation or concept map require, and what is the relevant comparison?",
+      "pdf_page": 377,
+      "page_lines": [
+        1,
+        39
+      ],
+      "raw_start": 0,
+      "raw_end": 2116,
+      "raw_sha256": "27f43a0e2626a93285502ea925e1fbf598377389117e0be2acad9214a9c31a15",
+      "normalized_sha256": "e8d1c656dd8e27c4194fe081bf1e5797cc2ea5fb0f9031afa6061cdcc6a0ec56"
+    },
+    {
+      "source": "multimedia",
+      "start": 38566,
+      "end": 38617,
+      "tokens": 512,
+      "reason": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+      "pdf_page": 341,
+      "page_lines": [
+        61,
+        112
+      ],
+      "raw_start": 2491,
+      "raw_end": 4540,
+      "raw_sha256": "d9d89ab924c003b51f82e4a0630b1381f5785b342ba024c49784cfcd362ea191",
+      "normalized_sha256": "0463f2e68660b8e51c52843f22ea4fdd69f3902714a16e90f6f01d999bad0b90"
+    },
+    {
+      "source": "multimedia",
+      "start": 47671,
+      "end": 47707,
+      "tokens": 409,
+      "reason": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+      "pdf_page": 416,
+      "page_lines": [
+        1,
+        37
+      ],
+      "raw_start": 0,
+      "raw_end": 1636,
+      "raw_sha256": "d0418eebbc52a4c52bcb4128ca2c3ca21dc4b74165cb90b1dc9699994dcf483b",
+      "normalized_sha256": "99fbb5ad17f963eb3544231918b4be30a838758e67246d656afeba28090c4b54"
+    },
+    {
+      "source": "multimedia",
+      "start": 47751,
+      "end": 47789,
+      "tokens": 447,
+      "reason": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+      "pdf_page": 417,
+      "page_lines": [
+        15,
+        53
+      ],
+      "raw_start": 795,
+      "raw_end": 2580,
+      "raw_sha256": "a6feb5c4ea60c75316ed69bd509b74587edcb7a3b7256eb969c52887cc5f430f",
+      "normalized_sha256": "01612a5b076640525f130038327904d6b47ec666babcc76066fb04d3266b6908"
+    },
+    {
+      "source": "multimedia",
+      "start": 50973,
+      "end": 51013,
+      "tokens": 497,
+      "reason": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+      "pdf_page": 444,
+      "page_lines": [
+        1,
+        41
+      ],
+      "raw_start": 0,
+      "raw_end": 1985,
+      "raw_sha256": "3de03420a0c9c2d2d31376f3dfe4cd6c8369a3bab8c0dc8c5c7e5bd07f843d76",
+      "normalized_sha256": "bf5cb7edd62d5af12ac9ce367b82795aa667517a4b3790837ccb89854cd25a65"
+    },
+    {
+      "source": "multimedia",
+      "start": 51552,
+      "end": 51582,
+      "tokens": 270,
+      "reason": "Check what the changed animation showed, how inquiry guidance works and when learner control depends on monitoring.",
+      "pdf_page": 448,
+      "page_lines": [
+        1,
+        31
+      ],
+      "raw_start": 0,
+      "raw_end": 1079,
+      "raw_sha256": "92c40ba925a4991746508598809a765a458617deeed6add9f4d0c29483b7e278",
+      "normalized_sha256": "a2105628284bc773df18433c3aca422fd751540b5642b901bb9446970e0e68d9"
+    },
+    {
+      "source": "multimedia",
+      "start": 38618,
+      "end": 38653,
+      "tokens": 395,
+      "reason": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+      "pdf_page": 341,
+      "page_lines": [
+        113,
+        148
+      ],
+      "raw_start": 4540,
+      "raw_end": 6118,
+      "raw_sha256": "087212f530a24dcc15d2fe3965f99030b28d5a5cb7e8c1acb7b2274de347c316",
+      "normalized_sha256": "2735f607c6b90a1aa28bcf064c883de2dee7ed9c42d82aa188921ae6b738379d"
+    },
+    {
+      "source": "multimedia",
+      "start": 53403,
+      "end": 53447,
+      "tokens": 533,
+      "reason": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+      "pdf_page": 465,
+      "page_lines": [
+        95,
+        139
+      ],
+      "raw_start": 4314,
+      "raw_end": 6447,
+      "raw_sha256": "e1963fab895726f63fe740d00365233e4f74e59d4f5670dde41bef51fac3e30c",
+      "normalized_sha256": "c816ab3610ff3622f7444a16c7d763bdeb2b5d265a5240aaeec4d656e5dc2250"
+    },
+    {
+      "source": "multimedia",
+      "start": 53448,
+      "end": 53501,
+      "tokens": 605,
+      "reason": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+      "pdf_page": 466,
+      "page_lines": [
+        1,
+        54
+      ],
+      "raw_start": 0,
+      "raw_end": 2409,
+      "raw_sha256": "e0e4f2c7b2741ddada8ff22f78ce2fb77d249e93ee67eb185481f255a78827f7",
+      "normalized_sha256": "4578f83006ffd71d5664b6b8987689afd851c6ad9835f13859044cf02bc5d1cb"
+    },
+    {
+      "source": "multimedia",
+      "start": 53606,
+      "end": 53647,
+      "tokens": 412,
+      "reason": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+      "pdf_page": 467,
+      "page_lines": [
+        9,
+        50
+      ],
+      "raw_start": 449,
+      "raw_end": 2098,
+      "raw_sha256": "cac37a2abfcbf378f4d077641e55d9b3cb99fc5fef4d9dc5760f40c427265c91",
+      "normalized_sha256": "04139d25d4c7e0e044fc0d5d41e3906e24e190b9f3385b1e440df454c7ca75a1"
+    },
+    {
+      "source": "multimedia",
+      "start": 53737,
+      "end": 53772,
+      "tokens": 395,
+      "reason": "Check the final coordination in the piano example and limits of feedback and help seeking in a rule-based tutor.",
+      "pdf_page": 468,
+      "page_lines": [
+        1,
+        36
+      ],
+      "raw_start": 0,
+      "raw_end": 1578,
+      "raw_sha256": "7960a4ae20eaed4a04f1ff6d7b26ca1ecc71a50fa9e304957e7e851a3a12412f",
+      "normalized_sha256": "374b1f0f09915a03d584a1d12b69ae881b7d94a247c398b927bfb2d3df0b541b"
+    },
+    {
+      "source": "multimedia",
+      "start": 58452,
+      "end": 58484,
+      "tokens": 383,
+      "reason": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+      "pdf_page": 509,
+      "page_lines": [
+        32,
+        64
+      ],
+      "raw_start": 1403,
+      "raw_end": 2936,
+      "raw_sha256": "c7147ab574b02fa5bd29a475bbd72a8a704783d194c0e1f0ab963471816f62b7",
+      "normalized_sha256": "82bf8c9694e7d98e90540a06657947007717ad0c4b230194f625b06aadc0d5fb"
+    },
+    {
+      "source": "multimedia",
+      "start": 58746,
+      "end": 58781,
+      "tokens": 309,
+      "reason": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+      "pdf_page": 511,
+      "page_lines": [
+        97,
+        132
+      ],
+      "raw_start": 3774,
+      "raw_end": 5009,
+      "raw_sha256": "8d685a6cd22a584d18370069ca29fac44fb930b55cec5d2095625e7a262df1c2",
+      "normalized_sha256": "ddf46c5fe64cbc1463c0b164486b78c1e56cdf3b673b6b0d1085f8b2f7fe59a8"
+    },
+    {
+      "source": "multimedia",
+      "start": 58810,
+      "end": 58839,
+      "tokens": 416,
+      "reason": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+      "pdf_page": 512,
+      "page_lines": [
+        1,
+        30
+      ],
+      "raw_start": 0,
+      "raw_end": 1663,
+      "raw_sha256": "87727ca2fe9fe47fc7d3417da66b263891f608895ba8914eb97e1d1204c1b71b",
+      "normalized_sha256": "c267bfbfa420f97efa28a17735f8818d4e8852ea3a88675f5d6347d946115a25"
+    },
+    {
+      "source": "multimedia",
+      "start": 58949,
+      "end": 58984,
+      "tokens": 481,
+      "reason": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+      "pdf_page": 513,
+      "page_lines": [
+        1,
+        36
+      ],
+      "raw_start": 0,
+      "raw_end": 1919,
+      "raw_sha256": "40e4d5595f1715d1a1141b1704f0b49ea48876663bd3b2506490d6b372f2d243",
+      "normalized_sha256": "95053c076aa961b9953b45caa99de0437e87d2477f6e77b97d46d2879160e621"
+    },
+    {
+      "source": "multimedia",
+      "start": 59128,
+      "end": 59170,
+      "tokens": 474,
+      "reason": "Distinguish a visible instructor from relevant gaze, a useful perspective, and a productive interruption in video.",
+      "pdf_page": 514,
+      "page_lines": [
+        54,
+        96
+      ],
+      "raw_start": 2319,
+      "raw_end": 4215,
+      "raw_sha256": "ecef518607232f0880c6bc7e65913762eeb1b0c424927b67ea8cfb13d9145395",
+      "normalized_sha256": "d3adba137401f02333cc0683f20329bc904a219ef5b43d8ad0df8a1759c4c2ef"
+    },
+    {
+      "source": "multimedia",
+      "start": 62744,
+      "end": 62773,
+      "tokens": 437,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 549,
+      "page_lines": [
+        1,
+        30
+      ],
+      "raw_start": 0,
+      "raw_end": 1747,
+      "raw_sha256": "b662a4ed569e688e2e3a7120eb91d3880f1b760bedc07f1d46e93929177a2f38",
+      "normalized_sha256": "dad86efd9e7750c51ef872f7239fd6065dfab2c21e6c1c4c1404e566f9b3d043"
+    },
+    {
+      "source": "multimedia",
+      "start": 62803,
+      "end": 62837,
+      "tokens": 447,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 550,
+      "page_lines": [
+        30,
+        64
+      ],
+      "raw_start": 1231,
+      "raw_end": 3021,
+      "raw_sha256": "f832a75932c44d19cdd7706055aa9a01decaf2135369fade24f4b3f446ab8d80",
+      "normalized_sha256": "dd724d8d5f7fb91b6062a9ec4739d9bcd58baae699577c7ef89861e69362e828"
+    },
+    {
+      "source": "multimedia",
+      "start": 62902,
+      "end": 62944,
+      "tokens": 367,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 551,
+      "page_lines": [
+        1,
+        43
+      ],
+      "raw_start": 0,
+      "raw_end": 1468,
+      "raw_sha256": "494931b6592a28438e3b3cc5737398d9fb2829954e1f0aeefc8b26e17625fa8d",
+      "normalized_sha256": "f75de0478e6aced1319abdcf153d760453a065ffc553e9353fafd5eff77614f7"
+    },
+    {
+      "source": "multimedia",
+      "start": 63035,
+      "end": 63067,
+      "tokens": 305,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 552,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1221,
+      "raw_sha256": "717f4b4812aff4494a141283c80137dc6530f503b05a9037a88fe260683bbce8",
+      "normalized_sha256": "e1d0f9459175592d323253f9eded046006eb62d6334e06759b4e64082ded594e"
+    },
+    {
+      "source": "multimedia",
+      "start": 65523,
+      "end": 65551,
+      "tokens": 397,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 575,
+      "page_lines": [
+        1,
+        29
+      ],
+      "raw_start": 0,
+      "raw_end": 1587,
+      "raw_sha256": "56331c9f6d1af95fee22aa49df6592f90af36c7709e0b57796d924b919991fdc",
+      "normalized_sha256": "d2c2a9b736049729eceefebb8dddcf788bde249e3cda4181b2652af3135d7ebf"
+    },
+    {
+      "source": "multimedia",
+      "start": 65708,
+      "end": 65753,
+      "tokens": 561,
+      "reason": "Which source links survive disagreement, and how can a picture alter a test's target?",
+      "pdf_page": 577,
+      "page_lines": [
+        1,
+        46
+      ],
+      "raw_start": 0,
+      "raw_end": 2246,
+      "raw_sha256": "55ddaa2ec164d1f6293b6320ce4c57198ed567fd7a7e1a48a7aacc8c290745e0",
+      "normalized_sha256": "4b065621574df956253c373175d579a4d5d090f4445d53b083b4487f33efe969"
+    },
+    {
+      "source": "multimedia",
+      "start": 46569,
+      "end": 46641,
+      "tokens": 825,
+      "reason": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+      "pdf_page": 407,
+      "page_lines": [
+        1,
+        73
+      ],
+      "raw_start": 0,
+      "raw_end": 3298,
+      "raw_sha256": "26deab4cbf36cf4d8b5e1c16948dd0bc1990df6918676469de14ba00be0abb35",
+      "normalized_sha256": "cea67bc10fd32492ead71775b04d5357a19606f0115e793a34ca793c9f0ae8f2"
+    },
+    {
+      "source": "multimedia",
+      "start": 46686,
+      "end": 46719,
+      "tokens": 365,
+      "reason": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+      "pdf_page": 408,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 1462,
+      "raw_sha256": "c2e06b89751d3a2debfe3e175883132a3f4a5d0ab02a80359af4aa37183cf13e",
+      "normalized_sha256": "e2fdedd09911cb988e5f0c0e25f6c5a5b359c45b02d8564fc99664ca6ea03be5"
+    },
+    {
+      "source": "multimedia",
+      "start": 28790,
+      "end": 28846,
+      "tokens": 618,
+      "reason": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+      "pdf_page": 257,
+      "page_lines": [
+        20,
+        76
+      ],
+      "raw_start": 1053,
+      "raw_end": 3524,
+      "raw_sha256": "d307944d8b7dcfde8c3ec326a0a9780860a3d6d613a03223775d052348e97189",
+      "normalized_sha256": "b10498c7a6903a234c577bcf8169dce997e3f7c5176bc237f0a8d4929cd56a4d"
+    },
+    {
+      "source": "multimedia",
+      "start": 23322,
+      "end": 23355,
+      "tokens": 391,
+      "reason": "Identify the criterion for reciprocal construction, conditions for fading examples and limits of transcript redundancy.",
+      "pdf_page": 213,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 1564,
+      "raw_sha256": "3312b41622a99e867b6de19970709ef03a6200eb486e04d378ca5c56631d9ea3",
+      "normalized_sha256": "4f6e6c08238c3163e5099fdc4a9e960414d247cfe102a2bdf9791bbbd802f57c"
+    },
+    {
+      "source": "multimedia",
+      "start": 35824,
+      "end": 35879,
+      "tokens": 549,
+      "reason": "Distinguish an immersive medium from the added activity and the particular learning outcome.",
+      "pdf_page": 320,
+      "page_lines": [
+        1,
+        56
+      ],
+      "raw_start": 0,
+      "raw_end": 2194,
+      "raw_sha256": "2b649d1e6dc8a5415c40ef9f46fdd4c32b32666fd398472de8e580ee37bda8c9",
+      "normalized_sha256": "0ae63fe59007f9a3721265f552a1769ada838a77d63d90455be0a0cbc4e6f281"
+    },
+    {
+      "source": "multimedia",
+      "start": 35970,
+      "end": 36025,
+      "tokens": 623,
+      "reason": "Distinguish an immersive medium from the added activity and the particular learning outcome.",
+      "pdf_page": 321,
+      "page_lines": [
+        1,
+        56
+      ],
+      "raw_start": 0,
+      "raw_end": 2487,
+      "raw_sha256": "4a2c23b6a1bb919a511bae31cf577ee66d4a00d3751aefd559c41b3c2f78cf2d",
+      "normalized_sha256": "29fb6c1247838258ce1dccba9725377dd7ab911f69a2a43f049eee75d7ff0778"
+    },
+    {
+      "source": "complex",
+      "start": 3788,
+      "end": 3824,
+      "tokens": 597,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 88,
+      "page_lines": [
+        1,
+        37
+      ],
+      "raw_start": 0,
+      "raw_end": 2416,
+      "raw_sha256": "fc7e7aa148dde1f2acc5f2b62642eee0a8f951d720def585b09e249fa63e9b72",
+      "normalized_sha256": "d70dc50198812bf7a04116fe83e021a4e7d11f24228e6141756de8b58b1895b8"
+    },
+    {
+      "source": "complex",
+      "start": 3874,
+      "end": 3943,
+      "tokens": 779,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 90,
+      "page_lines": [
+        1,
+        70
+      ],
+      "raw_start": 0,
+      "raw_end": 3209,
+      "raw_sha256": "5ecd96abdf6e630871b8f0495bab03cb3c44080b89ed0116cf3183a720b26a4f",
+      "normalized_sha256": "0e5690072b478e0bfead1e660ebfb7a75fcbe1914551cd19d32a1c5210b2d96c"
+    },
+    {
+      "source": "complex",
+      "start": 5674,
+      "end": 5711,
+      "tokens": 585,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 114,
+      "page_lines": [
+        1,
+        38
+      ],
+      "raw_start": 0,
+      "raw_end": 2383,
+      "raw_sha256": "39be2aedb99ad3c2611091965cb6e334eccb8892189027d4dbd041d6fd04851e",
+      "normalized_sha256": "69ac899245ef566e58fa545aeca186f7763a2e7f547b1b188318d86fc59a31fe"
+    },
+    {
+      "source": "complex",
+      "start": 6078,
+      "end": 6115,
+      "tokens": 655,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 121,
+      "page_lines": [
+        19,
+        56
+      ],
+      "raw_start": 266,
+      "raw_end": 2920,
+      "raw_sha256": "e78c39e0abea66a63c44103af9132faf1989689a1ef68f830459340ec7ce1aac",
+      "normalized_sha256": "dd0cdd0a070077a5a88cbca55cd878e39708a3d1ae46cdb0662c4fb7480d128b"
+    },
+    {
+      "source": "complex",
+      "start": 6471,
+      "end": 6535,
+      "tokens": 760,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 127,
+      "page_lines": [
+        1,
+        65
+      ],
+      "raw_start": 0,
+      "raw_end": 3121,
+      "raw_sha256": "94bd8feb957d91822759f553e0eb27e789c7814509361477c8ead68cd2a44ef4",
+      "normalized_sha256": "3ffa69a2fe1027d220754b6d6b8383802a42e953a543d202c905040913dcd1d5"
+    },
+    {
+      "source": "complex",
+      "start": 6536,
+      "end": 6589,
+      "tokens": 756,
+      "reason": "Locate a transferable contrast and identify changing relations, standards and double classification in the original whole task.",
+      "pdf_page": 128,
+      "page_lines": [
+        1,
+        54
+      ],
+      "raw_start": 0,
+      "raw_end": 3082,
+      "raw_sha256": "fca31ea15f20c7718557536905ef517ec7a62eea6fe0ca863d451fd961eb2a70",
+      "normalized_sha256": "cedba1545c1272404aa4ee1534d8a8aeedbce2232cf5e9579fbecac47c424031"
+    },
+    {
+      "source": "complex",
+      "start": 7461,
+      "end": 7489,
+      "tokens": 372,
+      "reason": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+      "pdf_page": 147,
+      "page_lines": [
+        1,
+        29
+      ],
+      "raw_start": 0,
+      "raw_end": 1522,
+      "raw_sha256": "320c6c75ba6beb5887f2c1c7e793c820b6464b94708d467815c44ced5bd8ff28",
+      "normalized_sha256": "314d58697c9cae62d28fb09c6adb01f307c53cfba4de1291c5bfc9ae3c0174c2"
+    },
+    {
+      "source": "complex",
+      "start": 10167,
+      "end": 10226,
+      "tokens": 692,
+      "reason": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+      "pdf_page": 191,
+      "page_lines": [
+        1,
+        60
+      ],
+      "raw_start": 0,
+      "raw_end": 2841,
+      "raw_sha256": "412b53de0b1eb8abb1abc14381dfa519dee86b679d69be714c9bb950986760d0",
+      "normalized_sha256": "b783e3acf2734524fb54b06524551f2acd2a8187faf61e6937db950e089f5cfb"
+    },
+    {
+      "source": "complex",
+      "start": 10227,
+      "end": 10258,
+      "tokens": 292,
+      "reason": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+      "pdf_page": 192,
+      "page_lines": [
+        1,
+        32
+      ],
+      "raw_start": 0,
+      "raw_end": 1216,
+      "raw_sha256": "9435352e14beddc657f4704b4b49179a9572702e4c46e055e8ad08e8465354fc",
+      "normalized_sha256": "1261f137706dc3589361e634875a490e0521ffa84e5b87fc763746fa4fef16f2"
+    },
+    {
+      "source": "complex",
+      "start": 10659,
+      "end": 10709,
+      "tokens": 750,
+      "reason": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+      "pdf_page": 199,
+      "page_lines": [
+        1,
+        51
+      ],
+      "raw_start": 0,
+      "raw_end": 3054,
+      "raw_sha256": "194c5c6a2a9255b9a876815fbcd1d96355467503b58e6903d7f9db9ddcb147b4",
+      "normalized_sha256": "83de5eaa9a18c70a5beb488efb12c6d3942a6af2cd1a243326d996769b125f97"
+    },
+    {
+      "source": "complex",
+      "start": 11152,
+      "end": 11203,
+      "tokens": 776,
+      "reason": "Differentiate emphasis shifts, sequencing of help, and whether a learner needs strategy feedback or another demonstration.",
+      "pdf_page": 211,
+      "page_lines": [
+        1,
+        52
+      ],
+      "raw_start": 0,
+      "raw_end": 3157,
+      "raw_sha256": "6e047ba62451ccb6a43eda0ef473277f740f49c3881256e0eb2978aac37036c7",
+      "normalized_sha256": "01e4606ea58cdeb17d11b1cd6692b725d8d22a4bf2ee069e34978128656fedd8"
+    },
+    {
+      "source": "complex",
+      "start": 11781,
+      "end": 11829,
+      "tokens": 691,
+      "reason": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+      "pdf_page": 224,
+      "page_lines": [
+        1,
+        49
+      ],
+      "raw_start": 0,
+      "raw_end": 2814,
+      "raw_sha256": "64e6f6e5efc0d26fa0736bccf8c21016c9a0205d70b59b86a0112923ba0137c1",
+      "normalized_sha256": "3e9eba067e035487c2257653c8902273c5da5b2b47a62682e65cbac7c9940135"
+    },
+    {
+      "source": "complex",
+      "start": 13197,
+      "end": 13244,
+      "tokens": 589,
+      "reason": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+      "pdf_page": 253,
+      "page_lines": [
+        1,
+        48
+      ],
+      "raw_start": 0,
+      "raw_end": 2413,
+      "raw_sha256": "31e7d34d5a1205f5e0dd9dc94276fd10f58546f1ded8029fb6cb09a149bb0e2c",
+      "normalized_sha256": "488b5d77167b1a9a76a325f6245c436566890e121439db4f083c404652619eb3"
+    },
+    {
+      "source": "complex",
+      "start": 13245,
+      "end": 13291,
+      "tokens": 708,
+      "reason": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+      "pdf_page": 254,
+      "page_lines": [
+        1,
+        47
+      ],
+      "raw_start": 0,
+      "raw_end": 2878,
+      "raw_sha256": "84e377096ba3ac75f014bba0d6ec448ab05074f55c999dad0a74e4c9b5dfa06e",
+      "normalized_sha256": "ea5ec6ed605947b2b1e60681ce4fd66d7499263260f56b391d80f092376207c8"
+    },
+    {
+      "source": "complex",
+      "start": 14047,
+      "end": 14101,
+      "tokens": 720,
+      "reason": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+      "pdf_page": 271,
+      "page_lines": [
+        1,
+        55
+      ],
+      "raw_start": 0,
+      "raw_end": 2948,
+      "raw_sha256": "6dc0317b835eb1e51d1df817f1d303930c89fda3e9b4b06de94c6f89d60d31e9",
+      "normalized_sha256": "c4347a8318db391bce0ae274525e056419ddbc043e4485acc560719531d5f2bf"
+    },
+    {
+      "source": "complex",
+      "start": 14396,
+      "end": 14439,
+      "tokens": 687,
+      "reason": "Check which form of corrective help permits self-repair and how to tell a persistent rule error from a model or prerequisite problem.",
+      "pdf_page": 281,
+      "page_lines": [
+        1,
+        44
+      ],
+      "raw_start": 0,
+      "raw_end": 2791,
+      "raw_sha256": "8d9f00c76b151fcc7dc2bff085f1cc376f6d17f75203012427e411812d7d3089",
+      "normalized_sha256": "4f4f05450cbb84dc76bf55be01e19dfbccef60f09583db4cb6f012fb5e74a5e9"
+    },
+    {
+      "source": "complex",
+      "start": 14933,
+      "end": 14976,
+      "tokens": 778,
+      "reason": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+      "pdf_page": 295,
+      "page_lines": [
+        1,
+        44
+      ],
+      "raw_start": 0,
+      "raw_end": 3153,
+      "raw_sha256": "d3aecf8fcf9d275e79bffa63efad5b173d7d6d1968f62f70111a4ff8898c4f43",
+      "normalized_sha256": "c091d0aa68ec2fd3ac5b6ea741a6c49b6ae0294c888b22fa8b1e7b377f55e146"
+    },
+    {
+      "source": "complex",
+      "start": 15461,
+      "end": 15510,
+      "tokens": 628,
+      "reason": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+      "pdf_page": 305,
+      "page_lines": [
+        1,
+        50
+      ],
+      "raw_start": 0,
+      "raw_end": 2567,
+      "raw_sha256": "ce79c3f1fe46c5fadfceb23a687a7467ed695bf28426c51b36363dceb7e27165",
+      "normalized_sha256": "84375cb4e7d21f7dd805b4d653a427169468da1fd414a10a377be854dd09e23d"
+    },
+    {
+      "source": "complex",
+      "start": 15511,
+      "end": 15563,
+      "tokens": 677,
+      "reason": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+      "pdf_page": 306,
+      "page_lines": [
+        1,
+        53
+      ],
+      "raw_start": 0,
+      "raw_end": 2773,
+      "raw_sha256": "6eeadce6e82775e5bd3c045122f42bfb2ab9017e8933ab821b91a51d544c0fa7",
+      "normalized_sha256": "4df406fd5be28ba39cccfaf0b874f394a953db79e2dda844033931fc578e33c4"
+    },
+    {
+      "source": "complex",
+      "start": 15564,
+      "end": 15629,
+      "tokens": 717,
+      "reason": "Check forms of practice, exceptional conditions for increasing its difficulty and requirements for returning to the whole task.",
+      "pdf_page": 307,
+      "page_lines": [
+        1,
+        66
+      ],
+      "raw_start": 0,
+      "raw_end": 2957,
+      "raw_sha256": "65c632317927cfbac504d32096be7907ab50643979d3dd1bb81a9ab69bbb4631",
+      "normalized_sha256": "874cef7f3b25582b7b15569e8c3fc35625b4d2bf54965053a0c875f87788b234"
+    },
+    {
+      "source": "complex",
+      "start": 16400,
+      "end": 16445,
+      "tokens": 812,
+      "reason": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+      "pdf_page": 321,
+      "page_lines": [
+        1,
+        46
+      ],
+      "raw_start": 0,
+      "raw_end": 3288,
+      "raw_sha256": "0b502669a821f016138def10d069de8827745ef2e47e3c69fd0e396e166a96fa",
+      "normalized_sha256": "0fb9e97f817838e48c9e3d6a34c0631236c2aa53d1594fa87ad8a1f0ce458ff9"
+    },
+    {
+      "source": "complex",
+      "start": 16446,
+      "end": 16500,
+      "tokens": 680,
+      "reason": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+      "pdf_page": 322,
+      "page_lines": [
+        1,
+        55
+      ],
+      "raw_start": 0,
+      "raw_end": 2787,
+      "raw_sha256": "c9067ed6fc40acab2dafce345a9e204209fc4f458add5783c0a65ffba4ef5f23",
+      "normalized_sha256": "0f97376433b23c1ba448da218864821f07a0d2efa4c4736f635fb3f9201f993e"
+    },
+    {
+      "source": "complex",
+      "start": 17079,
+      "end": 17129,
+      "tokens": 656,
+      "reason": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+      "pdf_page": 333,
+      "page_lines": [
+        1,
+        51
+      ],
+      "raw_start": 0,
+      "raw_end": 2682,
+      "raw_sha256": "0723ae89316ce1b49c138bf9bdb787fc057d017f36b61663a935d7d3b3c367e0",
+      "normalized_sha256": "c245da84db63e7562fb2de224d50b9500577d1aa5f2d8b169c6d4932cc1614b4"
+    },
+    {
+      "source": "complex",
+      "start": 17266,
+      "end": 17292,
+      "tokens": 459,
+      "reason": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+      "pdf_page": 340,
+      "page_lines": [
+        1,
+        27
+      ],
+      "raw_start": 0,
+      "raw_end": 1857,
+      "raw_sha256": "6c714869201e2e17d8fa3381ebe5401c5a97ec09af076ae1163ed8587ab5ea9e",
+      "normalized_sha256": "93332d71863d432d92fab1a5eb1c2314f42c2e9793f192670c98bc76d5d9e976"
+    },
+    {
+      "source": "complex",
+      "start": 17308,
+      "end": 17350,
+      "tokens": 766,
+      "reason": "Validate second-order support, decomposition of assessment evidence and classroom or workplace transfer conditions.",
+      "pdf_page": 341,
+      "page_lines": [
+        16,
+        58
+      ],
+      "raw_start": 30,
+      "raw_end": 3131,
+      "raw_sha256": "f30d7910fcefdf2e366b0259d61b7fe8639dd690309d31212805a70142e07463",
+      "normalized_sha256": "e69e19f6546f494a6705b71bfa735e29ffa1158dcfdfb3799e11afc1f2280ea1"
+    },
+    {
+      "source": "complex",
+      "start": 16501,
+      "end": 16530,
+      "tokens": 303,
+      "reason": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+      "pdf_page": 323,
+      "page_lines": [
+        1,
+        30
+      ],
+      "raw_start": 0,
+      "raw_end": 1248,
+      "raw_sha256": "2f525df3796f724b417198e4ac51bab1f599df8752e54e31d019f9c58934d9f3",
+      "normalized_sha256": "231a891e81c8190c7674d7e68059247f97ab53b0653c0bb91bf9aff0cf4d123c"
+    },
+    {
+      "source": "complex",
+      "start": 17155,
+      "end": 17197,
+      "tokens": 791,
+      "reason": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+      "pdf_page": 337,
+      "page_lines": [
+        12,
+        54
+      ],
+      "raw_start": 22,
+      "raw_end": 3223,
+      "raw_sha256": "fd4b823058f47878051ce512c90e56b4e7f374c55edee5b4323ca36941a2dfbf",
+      "normalized_sha256": "e23868fba4c1a3d6276a9f238f30ff32446b61b02b4a243a30ef68e0e5dca8de"
+    },
+    {
+      "source": "complex",
+      "start": 17203,
+      "end": 17242,
+      "tokens": 662,
+      "reason": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+      "pdf_page": 338,
+      "page_lines": [
+        6,
+        45
+      ],
+      "raw_start": 10,
+      "raw_end": 2692,
+      "raw_sha256": "ef23a7913589427cefcd742f79290f059596dc9d1c2f07ba5c5b742eb297cc33",
+      "normalized_sha256": "81a5e138def6b7369c676f000e0f04cf4723d58882631397ecc234c6324cc77a"
+    },
+    {
+      "source": "complex",
+      "start": 17475,
+      "end": 17514,
+      "tokens": 689,
+      "reason": "Close the resource-search sequence and check exceptions to assessment by integrated performance alone.",
+      "pdf_page": 345,
+      "page_lines": [
+        4,
+        43
+      ],
+      "raw_start": 7,
+      "raw_end": 2793,
+      "raw_sha256": "905d8c75b024fa04fd754316fb82c641c7531c4eaf01219527a48e79821117e8",
+      "normalized_sha256": "571af3c56066c02d76fb8e388536a08b8b04587db3956826c75976366b6af79f"
+    },
+    {
+      "source": "complex",
+      "start": 17517,
+      "end": 17547,
+      "tokens": 547,
+      "reason": "Check the actual objections to isolated tests and the distinction between selecting a task and executing it.",
+      "pdf_page": 346,
+      "page_lines": [
+        3,
+        33
+      ],
+      "raw_start": 4,
+      "raw_end": 2217,
+      "raw_sha256": "95ca41113b0977efdc1eeb549bcb18ef5d33f7d7cf87399a609b08683623bc04",
+      "normalized_sha256": "3c07322f0869d1de97fdefc30d4f6f5313949e402867d8bb7a94d34847cde0a4"
+    },
+    {
+      "source": "complex",
+      "start": 17693,
+      "end": 17720,
+      "tokens": 461,
+      "reason": "Check the actual objections to isolated tests and the distinction between selecting a task and executing it.",
+      "pdf_page": 350,
+      "page_lines": [
+        5,
+        32
+      ],
+      "raw_start": 8,
+      "raw_end": 1877,
+      "raw_sha256": "2f0f4bb74890ffd6a68d2bfb0f0d400caf926fefbbb50831d43abddd9a85fdff",
+      "normalized_sha256": "d45b240b5e729ce098b815276b946bc9b1ccc4c71cc83d88f4aa41dd9adc3f4a"
+    },
+    {
+      "source": "multimedia",
+      "start": 19898,
+      "end": 19958,
+      "tokens": 787,
+      "reason": "verification",
+      "pdf_page": 182,
+      "page_lines": [
+        1,
+        61
+      ],
+      "raw_start": 0,
+      "raw_end": 3143,
+      "raw_sha256": "5a528cab36faec1f55eab09203987cdb0fc212f5adfdca4ffc97d49d1c789839",
+      "normalized_sha256": "37bfad8c81ab85fb188f63b2386806ef2cbb894bcca3dccdefedd879fa2e0eff",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 21522,
+      "end": 21578,
+      "tokens": 702,
+      "reason": "verification",
+      "pdf_page": 195,
+      "page_lines": [
+        1,
+        57
+      ],
+      "raw_start": 0,
+      "raw_end": 2800,
+      "raw_sha256": "8b7368997182fd033a1ebb6ac4f92ac1d9323ae8a2df57fb31712e58d2c4994b",
+      "normalized_sha256": "d9436c95256f46e60db2306cb9e1ed8b13023e6455d6ef80cff73e3f77534e65",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 38506,
+      "end": 38565,
+      "tokens": 623,
+      "reason": "verification",
+      "pdf_page": 341,
+      "page_lines": [
+        1,
+        60
+      ],
+      "raw_start": 0,
+      "raw_end": 2491,
+      "raw_sha256": "d9612f9ca4899291bcead996e96c58cac41010a47f7e9a30c3d640db1c9b91b8",
+      "normalized_sha256": "0210b50a102efd6f66f73e6282c71493661a23d15e3eb45f55b4cc97db138dc5",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 38566,
+      "end": 38617,
+      "tokens": 512,
+      "reason": "verification",
+      "pdf_page": 341,
+      "page_lines": [
+        61,
+        112
+      ],
+      "raw_start": 2491,
+      "raw_end": 4540,
+      "raw_sha256": "d9d89ab924c003b51f82e4a0630b1381f5785b342ba024c49784cfcd362ea191",
+      "normalized_sha256": "0463f2e68660b8e51c52843f22ea4fdd69f3902714a16e90f6f01d999bad0b90",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 47751,
+      "end": 47789,
+      "tokens": 447,
+      "reason": "verification",
+      "pdf_page": 417,
+      "page_lines": [
+        15,
+        53
+      ],
+      "raw_start": 795,
+      "raw_end": 2580,
+      "raw_sha256": "a6feb5c4ea60c75316ed69bd509b74587edcb7a3b7256eb969c52887cc5f430f",
+      "normalized_sha256": "01612a5b076640525f130038327904d6b47ec666babcc76066fb04d3266b6908",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 38618,
+      "end": 38653,
+      "tokens": 395,
+      "reason": "verification",
+      "pdf_page": 341,
+      "page_lines": [
+        113,
+        148
+      ],
+      "raw_start": 4540,
+      "raw_end": 6118,
+      "raw_sha256": "087212f530a24dcc15d2fe3965f99030b28d5a5cb7e8c1acb7b2274de347c316",
+      "normalized_sha256": "2735f607c6b90a1aa28bcf064c883de2dee7ed9c42d82aa188921ae6b738379d",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 53448,
+      "end": 53501,
+      "tokens": 605,
+      "reason": "verification",
+      "pdf_page": 466,
+      "page_lines": [
+        1,
+        54
+      ],
+      "raw_start": 0,
+      "raw_end": 2409,
+      "raw_sha256": "e0e4f2c7b2741ddada8ff22f78ce2fb77d249e93ee67eb185481f255a78827f7",
+      "normalized_sha256": "4578f83006ffd71d5664b6b8987689afd851c6ad9835f13859044cf02bc5d1cb",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 62744,
+      "end": 62773,
+      "tokens": 437,
+      "reason": "verification",
+      "pdf_page": 549,
+      "page_lines": [
+        1,
+        30
+      ],
+      "raw_start": 0,
+      "raw_end": 1747,
+      "raw_sha256": "b662a4ed569e688e2e3a7120eb91d3880f1b760bedc07f1d46e93929177a2f38",
+      "normalized_sha256": "dad86efd9e7750c51ef872f7239fd6065dfab2c21e6c1c4c1404e566f9b3d043",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 65708,
+      "end": 65753,
+      "tokens": 561,
+      "reason": "verification",
+      "pdf_page": 577,
+      "page_lines": [
+        1,
+        46
+      ],
+      "raw_start": 0,
+      "raw_end": 2246,
+      "raw_sha256": "55ddaa2ec164d1f6293b6320ce4c57198ed567fd7a7e1a48a7aacc8c290745e0",
+      "normalized_sha256": "4b065621574df956253c373175d579a4d5d090f4445d53b083b4487f33efe969",
+      "question": "Does each draft example retain the precise function, comparison or task behind the claim?",
+      "resolution": "Restricted the DeFT prediction, distinguished the two simulation outcomes, retained the hybrid comparison, treated the cited treaty as a warrant in a text, and kept the tutor and test examples tied to the original tasks."
+    },
+    {
+      "source": "multimedia",
+      "start": 22032,
+      "end": 22087,
+      "tokens": 711,
+      "reason": "verification",
+      "pdf_page": 199,
+      "page_lines": [
+        1,
+        56
+      ],
+      "raw_start": 0,
+      "raw_end": 2842,
+      "raw_sha256": "6e722be21222bc69afaa63267c42b39613dc46f17aef14c4fe59fc5e4f96ac71",
+      "normalized_sha256": "8a95519138caa2c8902c60e9fe00a142d98d2fb31a94cd8669591047ab626cd8",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 38655,
+      "end": 38682,
+      "tokens": 297,
+      "reason": "verification",
+      "pdf_page": 342,
+      "page_lines": [
+        1,
+        28
+      ],
+      "raw_start": 0,
+      "raw_end": 1189,
+      "raw_sha256": "4d8ae6bcb7dd59d1ff1d81295b57dd34b47f4de30a6cc7d2649bd630b31237c2",
+      "normalized_sha256": "aed9c6f2c4ce14d2da6bd0d8348b37780e65b35fa09b22d12be08cd580a4c9b0",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 42352,
+      "end": 42393,
+      "tokens": 510,
+      "reason": "verification",
+      "pdf_page": 375,
+      "page_lines": [
+        1,
+        42
+      ],
+      "raw_start": 0,
+      "raw_end": 2040,
+      "raw_sha256": "8620c92376d8d53d660ac35691cdc1e8ce14ae363ce154bc5606078ca34b6600",
+      "normalized_sha256": "26075280e2508e164df9e1cdb2bec7030494523d546c4fd4bba9c90d70082653",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 42650,
+      "end": 42688,
+      "tokens": 529,
+      "reason": "verification",
+      "pdf_page": 377,
+      "page_lines": [
+        1,
+        39
+      ],
+      "raw_start": 0,
+      "raw_end": 2116,
+      "raw_sha256": "27f43a0e2626a93285502ea925e1fbf598377389117e0be2acad9214a9c31a15",
+      "normalized_sha256": "e8d1c656dd8e27c4194fe081bf1e5797cc2ea5fb0f9031afa6061cdcc6a0ec56",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 53403,
+      "end": 53447,
+      "tokens": 533,
+      "reason": "verification",
+      "pdf_page": 465,
+      "page_lines": [
+        95,
+        139
+      ],
+      "raw_start": 4314,
+      "raw_end": 6447,
+      "raw_sha256": "e1963fab895726f63fe740d00365233e4f74e59d4f5670dde41bef51fac3e30c",
+      "normalized_sha256": "c816ab3610ff3622f7444a16c7d763bdeb2b5d265a5240aaeec4d656e5dc2250",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 58746,
+      "end": 58781,
+      "tokens": 309,
+      "reason": "verification",
+      "pdf_page": 511,
+      "page_lines": [
+        97,
+        132
+      ],
+      "raw_start": 3774,
+      "raw_end": 5009,
+      "raw_sha256": "8d685a6cd22a584d18370069ca29fac44fb930b55cec5d2095625e7a262df1c2",
+      "normalized_sha256": "ddf46c5fe64cbc1463c0b164486b78c1e56cdf3b673b6b0d1085f8b2f7fe59a8",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 58949,
+      "end": 58984,
+      "tokens": 481,
+      "reason": "verification",
+      "pdf_page": 513,
+      "page_lines": [
+        1,
+        36
+      ],
+      "raw_start": 0,
+      "raw_end": 1919,
+      "raw_sha256": "40e4d5595f1715d1a1141b1704f0b49ea48876663bd3b2506490d6b372f2d243",
+      "normalized_sha256": "95053c076aa961b9953b45caa99de0437e87d2477f6e77b97d46d2879160e621",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 59128,
+      "end": 59170,
+      "tokens": 474,
+      "reason": "verification",
+      "pdf_page": 514,
+      "page_lines": [
+        54,
+        96
+      ],
+      "raw_start": 2319,
+      "raw_end": 4215,
+      "raw_sha256": "ecef518607232f0880c6bc7e65913762eeb1b0c424927b67ea8cfb13d9145395",
+      "normalized_sha256": "d3adba137401f02333cc0683f20329bc904a219ef5b43d8ad0df8a1759c4c2ef",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "multimedia",
+      "start": 63035,
+      "end": 63067,
+      "tokens": 305,
+      "reason": "verification",
+      "pdf_page": 552,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1221,
+      "raw_sha256": "717f4b4812aff4494a141283c80137dc6530f503b05a9037a88fe260683bbce8",
+      "normalized_sha256": "e1d0f9459175592d323253f9eded046006eb62d6334e06759b4e64082ded594e",
+      "question": "Which design, control and outcome details might change the proposed use of the result?",
+      "resolution": "Restored the interactivity condition, separated data mining from the wider review, identified both diagram conditions and specified the kind of essay assessed."
+    },
+    {
+      "source": "dialogic",
+      "start": 10913,
+      "end": 10958,
+      "tokens": 537,
+      "reason": "verification",
+      "pdf_page": 173,
+      "page_lines": [
+        20,
+        65
+      ],
+      "raw_start": 44,
+      "raw_end": 2241,
+      "raw_sha256": "1c42884cff48cc61a011d19c7a223e38c89fb8315c75e3d771b3fc8fa1570307",
+      "normalized_sha256": "8fe3c2b2326aa7a99f2592d4eb82aa27315ec043e587fb6cd86278f7cf610394",
+      "question": "Are the argumentative practices and the possibility of an unsettled ending correctly attributed?",
+      "resolution": "Retained the distinction between the sequence, the adapted rating tool and Alexander’s point about resolution."
+    },
+    {
+      "source": "dialogic",
+      "start": 10982,
+      "end": 11026,
+      "tokens": 608,
+      "reason": "verification",
+      "pdf_page": 174,
+      "page_lines": [
+        24,
+        68
+      ],
+      "raw_start": 63,
+      "raw_end": 2541,
+      "raw_sha256": "2083ef3a54ea2c8613ea88e30363af2419f902cf8e3728a2e6711bcf3ff659a0",
+      "normalized_sha256": "c4b93c4ca4fff58e85889a8ad4d060b0663cb35ec984100df73a95ac698ac3fb",
+      "question": "Are the argumentative practices and the possibility of an unsettled ending correctly attributed?",
+      "resolution": "Retained the distinction between the sequence, the adapted rating tool and Alexander’s point about resolution."
+    },
+    {
+      "source": "dialogic",
+      "start": 11051,
+      "end": 11075,
+      "tokens": 288,
+      "reason": "verification",
+      "pdf_page": 175,
+      "page_lines": [
+        25,
+        49
+      ],
+      "raw_start": 48,
+      "raw_end": 1226,
+      "raw_sha256": "f4da8c646953e39a89a1b64ab988a7bace07bf1eba0bbb2e62c546fa2c0ee67c",
+      "normalized_sha256": "064ca614daf67eff8aaf2a86a9d3835cb1cdb6f9929d1592b99debd24c0b1de7",
+      "question": "Are the argumentative practices and the possibility of an unsettled ending correctly attributed?",
+      "resolution": "Retained the distinction between the sequence, the adapted rating tool and Alexander’s point about resolution."
+    },
+    {
+      "source": "learning",
+      "start": 4618,
+      "end": 4650,
+      "tokens": 463,
+      "reason": "verification",
+      "pdf_page": 156,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 1882,
+      "raw_sha256": "c8db864fcd172ecd9a89f0a7dedd9c0c574d8a7604896aa9f4b3d78ab1f648a7",
+      "normalized_sha256": "f8b3656ae2821fd2a15979c8352b22fa2c1bf244e7159092388b3ef2f748475b",
+      "question": "Which page supports each intervention, and what counted as delayed feedback?",
+      "resolution": "Separated the writing example and comments, and checked the spreadsheet intervention against both detection and failed correction conditions."
+    },
+    {
+      "source": "learning",
+      "start": 4949,
+      "end": 4982,
+      "tokens": 500,
+      "reason": "verification",
+      "pdf_page": 166,
+      "page_lines": [
+        1,
+        34
+      ],
+      "raw_start": 0,
+      "raw_end": 2036,
+      "raw_sha256": "55393abb158c36f6735321a4dfea2b60475ed2ccc91651a298f3c7da0a1830f6",
+      "normalized_sha256": "be4be79d65f2f9e0da0f487410e418f32a42d68368d1b6deb3ae55a949bf7090",
+      "question": "Which page supports each intervention, and what counted as delayed feedback?",
+      "resolution": "Separated the writing example and comments, and checked the spreadsheet intervention against both detection and failed correction conditions."
+    },
+    {
+      "source": "learning",
+      "start": 5050,
+      "end": 5082,
+      "tokens": 497,
+      "reason": "verification",
+      "pdf_page": 169,
+      "page_lines": [
+        1,
+        33
+      ],
+      "raw_start": 0,
+      "raw_end": 2017,
+      "raw_sha256": "4abcd79b9b4eb07d85751cf7d9ce9ae97bc0684a5f48daa67596904ce2c715e7",
+      "normalized_sha256": "221b35cb922ebfc1c1a64a34977e6a721070d8fcdd040f7ce3bd03efed652ce4",
+      "question": "Which page supports each intervention, and what counted as delayed feedback?",
+      "resolution": "Separated the writing example and comments, and checked the spreadsheet intervention against both detection and failed correction conditions."
+    },
+    {
+      "source": "learning",
+      "start": 5083,
+      "end": 5113,
+      "tokens": 426,
+      "reason": "verification",
+      "pdf_page": 170,
+      "page_lines": [
+        1,
+        31
+      ],
+      "raw_start": 0,
+      "raw_end": 1729,
+      "raw_sha256": "689e381c788a91bdd7d68d80ee1e4f29d9a18e2af54195f24b261d8a2d731f2b",
+      "normalized_sha256": "f2a6fde4bb9306db7b173320e306abadd23367c5dbedb81346ad0e263fcdc279",
+      "question": "Which page supports each intervention, and what counted as delayed feedback?",
+      "resolution": "Separated the writing example and comments, and checked the spreadsheet intervention against both detection and failed correction conditions."
+    },
+    {
+      "source": "awareness",
+      "start": 3450,
+      "end": 3495,
+      "tokens": 859,
+      "reason": "verification",
+      "pdf_page": 79,
+      "page_lines": [
+        1,
+        46
+      ],
+      "raw_start": 0,
+      "raw_end": 3483,
+      "raw_sha256": "53379a40e4f258cef499f11e5746b446676baced93ecd3f9c418b93c1ecf59e0",
+      "normalized_sha256": "339ae60f965b588394d463e58c0adffc99d6df804fcda3a073ca99ee8ea41d06",
+      "question": "Are the guesses observed or illustrative and how does the number of fingers matter?",
+      "resolution": "Retained the hypothetical nature of the guesses and distinguished the functions of fingers, names and number facts."
+    },
+    {
+      "source": "awareness",
+      "start": 3496,
+      "end": 3538,
+      "tokens": 770,
+      "reason": "verification",
+      "pdf_page": 80,
+      "page_lines": [
+        1,
+        43
+      ],
+      "raw_start": 0,
+      "raw_end": 3124,
+      "raw_sha256": "1921971568c6b1a229c1f57144be5f19f60402e955ceb3dc4ac62dea748e9473",
+      "normalized_sha256": "a57a61aa58b289bc8dafecaabca4092ab995fbe95d53b46b1832920fa3165301",
+      "question": "Are the guesses observed or illustrative and how does the number of fingers matter?",
+      "resolution": "Retained the hypothetical nature of the guesses and distinguished the functions of fingers, names and number facts."
+    },
+    {
+      "source": "awareness",
+      "start": 3539,
+      "end": 3589,
+      "tokens": 646,
+      "reason": "verification",
+      "pdf_page": 81,
+      "page_lines": [
+        1,
+        51
+      ],
+      "raw_start": 0,
+      "raw_end": 2636,
+      "raw_sha256": "522e4b1f60bb4400404c9a4308ec4ba5cf2fe257aa3b8855aabcf311d0e5678b",
+      "normalized_sha256": "08c1b453b8a8ae19713662604c0b0ecc07ce9262024ec625422cc3ed8f19bdbd",
+      "question": "Are the guesses observed or illustrative and how does the number of fingers matter?",
+      "resolution": "Retained the hypothetical nature of the guesses and distinguished the functions of fingers, names and number facts."
+    },
+    {
+      "source": "awareness",
+      "start": 4199,
+      "end": 4243,
+      "tokens": 564,
+      "reason": "verification",
+      "pdf_page": 94,
+      "page_lines": [
+        1,
+        45
+      ],
+      "raw_start": 0,
+      "raw_end": 2305,
+      "raw_sha256": "3334c1583ddde4a129e31dfadfc779af6fcd62dfff3488fa419f8431fac745d3",
+      "normalized_sha256": "556d2a208e372e6a2ff313c2660f9d2250987e04f848f834b61960458e1528b9",
+      "question": "Does the particle example warrant the attributed contrast and its physical illustration?",
+      "resolution": "Distinguished statements about having atoms from seeing a substance as constituted by atoms and considered the limits of the aggregate-property example."
+    },
+    {
+      "source": "awareness",
+      "start": 4244,
+      "end": 4271,
+      "tokens": 458,
+      "reason": "verification",
+      "pdf_page": 95,
+      "page_lines": [
+        1,
+        28
+      ],
+      "raw_start": 0,
+      "raw_end": 1863,
+      "raw_sha256": "8a377d4a1b56168b99b0735f43d6d4a3acea1b94a40223fe25f2e1147182bc3d",
+      "normalized_sha256": "7fbe65a5697d392668e820a9dfc6e62284534e8f1559334665446bcb82c42259",
+      "question": "Does the particle example warrant the attributed contrast and its physical illustration?",
+      "resolution": "Distinguished statements about having atoms from seeing a substance as constituted by atoms and considered the limits of the aggregate-property example."
+    },
+    {
+      "source": "dialogic",
+      "start": 1233,
+      "end": 1276,
+      "tokens": 703,
+      "reason": "verification",
+      "pdf_page": 28,
+      "page_lines": [
+        14,
+        57
+      ],
+      "raw_start": 26,
+      "raw_end": 2886,
+      "raw_sha256": "063cb3e788b1b5d864655f711311363bf22ea8ff33ecb62c949f9830783fac83",
+      "normalized_sha256": "6f1aa1f9fa3f0bc4aee7703c7ef297f887d353fb18054124942f396231d03a91",
+      "question": "What kind of observation was the fabric case?",
+      "resolution": "Retained the time spent in the classroom and the contrast between nominal openness and the response admitted."
+    },
+    {
+      "source": "dialogic",
+      "start": 1298,
+      "end": 1341,
+      "tokens": 725,
+      "reason": "verification",
+      "pdf_page": 29,
+      "page_lines": [
+        22,
+        65
+      ],
+      "raw_start": 42,
+      "raw_end": 2989,
+      "raw_sha256": "2da88a74bbc50bf97216f71266f7e5441e55163dfa565dbc870f4995cc79b836",
+      "normalized_sha256": "9af06ca87920c5b0e251e2b1586850f0b445b95442d0a17598470e9df040b866",
+      "question": "What kind of observation was the fabric case?",
+      "resolution": "Retained the time spent in the classroom and the contrast between nominal openness and the response admitted."
+    },
+    {
+      "source": "complex",
+      "start": 6078,
+      "end": 6115,
+      "tokens": 655,
+      "reason": "verification",
+      "pdf_page": 121,
+      "page_lines": [
+        19,
+        56
+      ],
+      "raw_start": 266,
+      "raw_end": 2920,
+      "raw_sha256": "e78c39e0abea66a63c44103af9132faf1989689a1ef68f830459340ec7ce1aac",
+      "normalized_sha256": "dd0cdd0a070077a5a88cbca55cd878e39708a3d1ae46cdb0662c4fb7480d128b",
+      "question": "Does the passage distinguish conventions from performance criteria, and where does the attitude attach?",
+      "resolution": "Rechecked against the filming example and attached the attitude to coaching the person being filmed."
+    }
+  ]
+}

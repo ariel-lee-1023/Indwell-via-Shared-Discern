@@ -84,4 +84,4 @@ For differences in ways of understanding, start with Marton and Booth; for whole
 
 **Evidence boundary:** indwell/shared/discern expresses this skill's design direction, not terminology shared by all five books or a summary of Polanyi. Transfer from classrooms, groups, professional training, and multimedia research to one-to-one AI teaching remains a design to be tested. Learning efficacy has not been established. Do not load maintenance ledgers for everyday teaching.
 
-**Books**: 5 | **Updated**: 2026-10-13 | **Depth**: study
+**Books**: 5 | **Updated**: 2026-12-27 | **Depth**: study
