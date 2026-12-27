@@ -1,11 +1,6 @@
 {
-  "errors": [
-    "examples/ — the only subdirectory the generated skill may have is references/ (no chapters/, no per-book folders)"
-  ],
-  "warnings": [
-    "references/sources.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-    "references/ste-and-chinese.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
-  ],
+  "errors": [],
+  "warnings": [],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/indwell-via-shared-discern",
@@ -17,6 +12,15 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
+    "guides": {
+      "sources.md": 983,
+      "ste-and-chinese.md": 1357
+    },
+    "tables": {},
+    "aliases": {},
+    "support": [
+      "examples"
+    ],
     "master_body_tokens": 3213,
     "master_budget": 3325,
     "master_capabilities": 5,

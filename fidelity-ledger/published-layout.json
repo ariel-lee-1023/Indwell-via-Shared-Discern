@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "sources": [
+    "reference-alexander-dialogic.md",
+    "reference-ambrose-learning.md",
+    "reference-marton-booth-awareness.md",
+    "reference-multimedia-handbook.md",
+    "reference-van-merrienboer-complex.md"
+  ],
+  "guides": [
+    "sources.md",
+    "ste-and-chinese.md"
+  ],
+  "aliases": {},
+  "support": [
+    "examples"
+  ]
+}

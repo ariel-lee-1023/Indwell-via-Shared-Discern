@@ -1,14 +1,8 @@
 {
   "status": "pass",
   "errors": [],
-  "profile": "English existing-skill fold-in; inherited examples/STE allowed",
-  "generic_shape_exemptions": [
-    "examples/ — the only subdirectory the generated skill may have is references/ (no chapters/, no per-book folders)"
-  ],
-  "generic_warnings_preserved": [
-    "references/sources.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md",
-    "references/ste-and-chinese.md — unexpected file; the contract is reference-<slug>.md, and optionally topic-index.md"
-  ],
+  "profile": "Published inventory with five sources, two guides and worked examples",
+  "generic_warnings_preserved": [],
   "core_tokens_estimated": 3213,
   "reference_budgets": {
     "reference-alexander-dialogic.md": {

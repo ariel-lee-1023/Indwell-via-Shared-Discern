@@ -1,6 +1,6 @@
 """Validate this existing-skill fold-in while retaining the inherited examples directory.
 Usage: python3 validate-foldin.py TOOL_ROOT SKILL_ROOT
-Retains raw default validator output and exempts only documented shape differences.
+Compare every source and guide with the published profile and retain all its findings.
 """
 import sys,json,re,hashlib
 from pathlib import Path
@@ -10,12 +10,24 @@ from validate_library import validate
 from count_tokens import estimate_tokens,strip_frontmatter
 from reference_budget import reference_budget
 rep=validate(root,layout='published-repo')
-(root/'fidelity-ledger/generic-validation.json').write_text(json.dumps(rep.__dict__,ensure_ascii=False,indent=2))
+(root/'fidelity-ledger/generic-validation.json').write_text(json.dumps(rep.__dict__,ensure_ascii=False,indent=2)+'\n')
 refs=sorted((root/'references').glob('reference-*.md'))
-allowed={'examples/ — the only subdirectory the generated skill may have is references/ (no chapters/, no per-book folders)'}
-errors=[e for e in rep.errors if e not in allowed]
-sections=[9,7,8,46,16];budgets={}
-for p,n in zip(refs,sections):
+errors=list(rep.errors)
+sections={'reference-alexander-dialogic.md':9, 'reference-ambrose-learning.md':7,
+          'reference-marton-booth-awareness.md':8, 'reference-multimedia-handbook.md':46,
+          'reference-van-merrienboer-complex.md':16}
+if set(rep.facts.get('references', {})) != set(sections):
+ errors.append('Expected the five canonical sources')
+if set(rep.facts.get('guides', {})) != {'sources.md','ste-and-chinese.md'}:
+ errors.append('Expected the bibliography and language guide')
+budgets={}
+for p in refs:
+ if p.name not in sections:
+  errors.append(f'{p.name}: unknown source')
+  continue
+ n=sections[p.name]
+ if rep.facts.get('references',{}).get(p.name,{}).get('sections') != n:
+  errors.append(f'{p.name}: expected {n} source sections')
  text=p.read_text()
  if not re.search(r'PDF|L\d+|p\d+',text):errors.append(f'{p.name}: missing source locators')
  tokens=estimate_tokens(text);target=reference_budget(n,'study','text')
@@ -33,6 +45,6 @@ for p in [root/'SKILL.md',*sorted(root.glob('references/*.md'))]:
 if 'Respond in the language the user uses, or in the language they explicitly request.' not in (root/'SKILL.md').read_text():errors.append('response language rule missing')
 master_tokens=estimate_tokens(strip_frontmatter((root/'SKILL.md').read_text()))
 if master_tokens>4500:errors.append('core exceeds cap')
-report={'status':'pass' if not errors else 'fail','errors':errors,'profile':'English existing-skill fold-in; inherited examples/STE allowed','generic_shape_exemptions':[e for e in rep.errors if e in allowed],'generic_warnings_preserved':rep.warnings,'core_tokens_estimated':master_tokens,'reference_budgets':budgets,'not_tested':['independent model behavior','learning efficacy','host import','README Mermaid rendering'],'runtime_hashes':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [root/'SKILL.md',*sorted(root.glob('references/*.md')),*sorted(root.glob('examples/*'))]}}
-(root/'fidelity-ledger/foldin-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+report={'status':'pass' if not errors else 'fail','errors':errors,'profile':'Published inventory with five sources, two guides and worked examples','generic_warnings_preserved':rep.warnings,'core_tokens_estimated':master_tokens,'reference_budgets':budgets,'not_tested':['independent model behavior','learning efficacy','host import','README Mermaid rendering'],'runtime_hashes':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [root/'SKILL.md',*sorted(root.glob('references/*.md')),*sorted(root.glob('examples/*'))]}}
+(root/'fidelity-ledger/foldin-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'status':report['status'],'errors':errors,'core_tokens':master_tokens,'references':budgets},ensure_ascii=False,indent=2));sys.exit(bool(errors))
