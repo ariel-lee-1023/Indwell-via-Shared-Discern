@@ -84,6 +84,8 @@ An apparently open question can admit just one answer. A prompt can also solve t
 
 The [second source review](fidelity-ledger/depth-review-2026-12-27.md) maps each book’s chapters to teaching decisions and records the examples and qualifications checked in the English PDFs. The [updated allocation](fidelity-ledger/depth-allocation-2026-12-27.md) measures the revised references.
 
+In the [submerged target example](references/reference-ambrose-learning.md), both groups improve with practice. Moving the target from twelve inches under water to four reveals what the first exercise could not. The group that had also studied refraction adapts more successfully.
+
 The [earlier English audit](fidelity-ledger/original-english-audit.md) preserves the initial corrections. The [current inventory](fidelity-ledger/original-english-claim-audit.json) and [validation counts](fidelity-ledger/original-english-audit-validation.json) cover the core and all seven references. Counts include design advice, navigation and inherited STE material. The official STE sources were not independently reverified. The handbook map now accompanies selected body evidence from all 46 chapters. The recorded page spans indicate where passages were checked, without implying complete readings.
 
 See the [English revision record](fidelity-ledger/english-release.md), [coverage and selection](fidelity-ledger/coverage.md), [version and budgets](fidelity-ledger/build.md) and [validation](fidelity-ledger/validation.md) for earlier stages and their limits. Historical language and delivery settings have been superseded. Source manuscripts and PDFs are excluded from the package.

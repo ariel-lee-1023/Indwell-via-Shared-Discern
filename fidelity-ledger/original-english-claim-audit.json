@@ -8392,11 +8392,12 @@
         ]
       }
     ],
-    "final_text": "**When conditions change.** Two groups improved at throwing darts at a submerged target at one depth. After one group learned the principle of refraction, the groups differed in how well they adjusted to a shallower target. In negotiation training, comparing cases brought out underlying relationships more effectively than analyzing each case separately. These comparisons help explain the authors’ two directions for practice. Given a situation, select a method and reconsider after one condition changes. Given the method, generate situations in which it belongs. Either can test selection before execution (pp. 108, 110–111, 119).",
+    "final_text": "**When conditions change.** Both groups improved with practice throwing darts at a target twelve inches under water. Only one group then received instruction on refraction. When the target moved to a depth of four inches, that group adjusted its strategy and outperformed the other. In negotiation training, comparing cases brought out underlying relationships more effectively than analyzing each case separately. These comparisons help explain the authors’ two directions for practice. Given a situation, select a method and reconsider after one condition changes. Given the method, generate situations in which it belongs. Either can test selection before execution (pp. 108, 110–111, 119).",
     "review": "Reconstruct the transfer comparison and distinguish context selection from computation.",
     "review_date": "2026-12-27",
     "review_pass": "depth",
-    "final_line": 87
+    "final_line": 87,
+    "review_2026_12_27": "The account on p. 110 specifies both depths, the order of practice and instruction, and which group performed better when the depth changed."
   },
   {
     "id": "reference-ambrose-learning:depth-12",

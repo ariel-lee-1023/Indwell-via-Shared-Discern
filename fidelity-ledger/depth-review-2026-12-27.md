@@ -13,7 +13,7 @@ The five source references retain the chapter-based allowances from the earlier 
 | Work key | Passages | Fresh PDF pages | Distinct lines | Of those in earlier pass | Repeated here | Estimated input | 4× alert |
 |---|---:|---:|---:|---:|---:|---:|---|
 | dialogic | 67 | 59 | 1,774 | 18 | 0 | 24,202 | No |
-| learning | 89 | 83 | 1,962 | 0 | 0 | 26,499 | No |
+| learning | 90 | 83 | 1,962 | 0 | 11 | 26,678 | No |
 | awareness | 94 | 80 | 2,336 | 0 | 0 | 35,323 | Yes |
 | multimedia | 137 | 113 | 3,738 | 4 | 0 | 40,949 | No |
 | complex | 114 | 102 | 3,094 | 0 | 0 | 40,103 | Yes |
@@ -46,11 +46,11 @@ The inherited STE materials are aids to language and adaptation. They remain out
 
 **Reason for review.** Basic diagnoses were sound, but recognition, selection and application lacked parallel cases. Most appendices were only named. Motivation obscured the possibility that opposite estimates of success can both explain apparent avoidance.
 
-**Revised.** The reinforcement, chess and green-roof examples expose retrieval errors. Competing goals, protective conduct and low-ability cues complicate reading a student’s behavior. Acting, darts, programming and revising a paper separate performance from learning. Each appendix now supports its own judgment, with limits on self-ratings, checklists and peer feedback.
+**Revised.** The reinforcement, chess and green-roof examples expose retrieval errors. Competing goals, protective conduct and low-ability cues complicate reading a student’s behavior. Acting, darts, programming and revising a paper separate performance from learning. Each appendix now supports its own judgment, with limits on self-ratings, checklists and peer feedback. In the darts example both groups improved at the original depth. The group subsequently taught refraction did better at the new depth.
 
-**Boundary question.** When a learner finishes every item on a supplied schedule yet cannot plan the next paper, which skill did the schedule actually exercise and how could independent planning be observed?
+**Boundary question.** When a learner finishes every item on a supplied schedule yet cannot plan the next paper, which skill did the schedule actually exercise and how could independent planning be observed? Which comparison reveals the advantage of instruction when the target changes?
 
-**Primary checks.** Contents and exhibits PDF9–12. PDF28, 45, 49, 55, 61, 64, 79–83, 85–86, 89 distinguish prerequisite and structural knowledge. PDF95, 99–100, 104, 107–108, 110, 188, 190–191, 193, 196, 201, 208, 212 address value, development and climate. PDF123, 131–132, 134, 136–138, 145, 158–159, 161–162, 165, 173–177 compare practice and transfer. PDF222, 229, 231–234, 238–240, 245, 248, 250 and selected passages at PDF251–252, 254, 256–259, 270–271, 273–274, 276–277, 279–285 check appraisal and instruments.
+**Primary checks.** Contents and exhibits PDF9–12. PDF28, 45, 49, 55, 61, 64, 79–83, 85–86, 89 distinguish prerequisite and structural knowledge. PDF95, 99–100, 104, 107–108, 110, 188, 190–191, 193, 196, 201, 208, 212 address value, development and climate. PDF123, 131–132, 134, 136–138, 145, 158–159, 161–162, 165, 173–177 compare practice and transfer. PDF222, 229, 231–234, 238–240, 245, 248, 250 and selected passages at PDF251–252, 254, 256–259, 270–271, 273–274, 276–277, 279–285 check appraisal and instruments. P. 110 (PDF136) gives the order of practice and instruction and the direction of the difference at the shallower depth.
 
 **Limit.** The teaching dilemmas and evidence are the authors’ 2010 synthesis. No independent assessment of individual studies, developmental labels for chat users or reproduction of whole scoring forms.
 

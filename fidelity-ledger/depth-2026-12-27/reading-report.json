@@ -9,8 +9,8 @@
   },
   "learning": {
     "unique_lines": 1962,
-    "repeated_lines": 0,
-    "input_tokens": 26499,
+    "repeated_lines": 11,
+    "input_tokens": 26678,
     "unresolved": [],
     "coverage_fraction": 0.17511602998928955,
     "budget_alert": false

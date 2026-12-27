@@ -4,7 +4,7 @@ The [work-by-work review](depth-review-2026-12-27.md) documents the questions, e
 
 The [core](../SKILL.md) costs about 3,371 tokens, including 2,512 before the loading guide after front matter and 700 from the guide onward. Dialogue turns, evidence of changed understanding and the decision to intervene belong together. Five books supply detail. Two inherited guides keep separate roles.
 
-The 7 files together changed from 25,952 to 40,882 body tokens and from 26,623 to 41,553 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 4 fall below, 1 within and 0 above. 2 require a separate assessment.
+The 7 files together changed from 25,952 to 40,897 body tokens and from 26,623 to 41,567 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 4 fall below, 1 within and 0 above. 2 require a separate assessment.
 
 ## Two different comparisons
 
@@ -15,7 +15,7 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 | File | Sections | Earlier body range | Body before → now | Whole before → now | Whole-file band | Position |
 |---|---:|---:|---:|---:|---:|---|
 | [alexander-dialogic](../references/reference-alexander-dialogic.md) | 9 | 3,100–4,350 | 3,957 → 6,130 | 4,058 → 6,231 | 7,020–8,580 | below |
-| [ambrose-learning](../references/reference-ambrose-learning.md) | 7 | 3,200–4,500 | 3,983 → 6,299 | 4,065 → 6,382 | 6,542–7,995 | below |
+| [ambrose-learning](../references/reference-ambrose-learning.md) | 7 | 3,200–4,500 | 3,983 → 6,314 | 4,065 → 6,396 | 6,542–7,995 | below |
 | [marton-booth-awareness](../references/reference-marton-booth-awareness.md) | 8 | 3,300–4,700 | 3,999 → 6,584 | 4,111 → 6,696 | 6,788–8,297 | below |
 | [multimedia-handbook](../references/reference-multimedia-handbook.md) | 46 | 5,500–8,300 | 6,916 → 11,306 | 7,075 → 11,464 | 12,126–14,821 | below |
 | [van-merrienboer-complex](../references/reference-van-merrienboer-complex.md) | 16 | 3,600–5,100 | 4,861 → 8,327 | 4,974 → 8,440 | 8,370–10,230 | within |
@@ -36,7 +36,7 @@ The comparison now connects normative assumptions, register, subject-specific wa
 
 Study depth, text. Body above the earlier range. PDF9–10 list seven numbered chapters, one per principle. The introductory material, conclusion and eight appendices are separate.
 
-The reinforcement, chess and green-roof examples expose retrieval errors. Competing goals, protective conduct and low-ability cues complicate reading a student’s behavior. Acting, darts, programming and revising a paper separate performance from learning. Each appendix now supports its own judgment, with limits on self-ratings, checklists and peer feedback. The teaching dilemmas and evidence are the authors’ 2010 synthesis. No independent assessment of individual studies, developmental labels for chat users or reproduction of whole scoring forms.
+The reinforcement, chess and green-roof examples expose retrieval errors. Competing goals, protective conduct and low-ability cues complicate reading a student’s behavior. Acting, darts, programming and revising a paper separate performance from learning. Each appendix now supports its own judgment, with limits on self-ratings, checklists and peer feedback. In the darts example both groups improved at the original depth. The group subsequently taught refraction did better at the new depth. The teaching dilemmas and evidence are the authors’ 2010 synthesis. No independent assessment of individual studies, developmental labels for chat users or reproduction of whole scoring forms.
 
 ### marton-booth-awareness
 
@@ -54,7 +54,7 @@ Recovered comparisons within and across chapters. Addressing the learner and dis
 
 Study depth, text. Body above the earlier range. Fourth edition PDF8–9 list chapters 1–16. The ten design activities occupy chapters 4–13. Appendices and glossary are separate.
 
-Recovered the assessment and support decisions leading to a harder class. The printed hierarchy and rubric now remain distinct. The last promotional film task is still tutored despite having no built-in solution. Rules, prerequisites and practice have separate tests, with backward accumulation for difficult wholes and forward accumulation for long routines. The hierarchy uses a different label for capturing audio from the rubric. No harmonization assumed. The lower part of Figure 5.5 renders poorly, so the matrix explanation relies on the legible upper area and surrounding text. Only selected visuals verified. No AI performance inference.
+Recovered the assessment and support decisions leading to a harder class. The printed hierarchy and rubric now remain distinct. The last promotional film task is still tutored despite having no built-in solution. Rules, prerequisites and practice have separate tests, with backward accumulation for difficult wholes and forward accumulation for long routines. The hierarchy uses a different label for capturing audio from the rubric. No harmonization assumed. The lower part of Figure 5.5 renders poorly, so the matrix explanation relies on the legible upper area and surrounding text. The visual checks covered PDF81, 107, 113, 130, 133, 376–377 and 379–380. No AI performance inference.
 
 ### sources
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "purpose": "Second source comparison, independent of the earlier selection of reading spans.",
+  "purpose": "Second source comparison, including a final check of decision conditions. The earlier selection of reading spans is recorded separately.",
   "coordinates": "One-based PDF pages and inclusive line numbers in the extracted original. Source lines run continuously from page 1. Page lines restart at 1. Raw offsets, where present, are page-local Unicode positions, zero-based with exclusive end.",
   "cleaning": "Count the returned passages after NFKC normalization, whitespace cleanup, PDF and blank-line denoising and removal of recurring JSTOR download notices. SHA-256 of the normalized passage uses UTF-8. Count selected passages separately from title searches and preview lines used for navigation. Partial display of long outputs can make these input estimates conservative.",
   "budget_basis": "The original estimates for the five source references, by chapter count carried forward for continuity with the earlier pass. The alert compares expenditure with four times this historical allowance.",
@@ -8077,6 +8077,24 @@
       "raw_start": 78,
       "raw_end": 2428,
       "raw_sha256": "3d4fc2cba4909e871c9bd768df221d272d4fad5e3fb002883e0fd2becdffeede"
+    },
+    {
+      "source": "learning",
+      "start": 3969,
+      "end": 3979,
+      "tokens": 179,
+      "reason": "Verify the order of practice, instruction and the changed target in the transfer example.",
+      "pdf_page": 136,
+      "page_lines": [
+        7,
+        17
+      ],
+      "normalized_sha256": "7814970cd6ee4cdb9910d848bd8fbbc0a7531a69f7d258d57255ecd1ea98207a",
+      "question": "Which group performed better at the new depth?",
+      "resolution": "Both improved at the first depth. The group then taught refraction adapted its strategy and outperformed the other group at the shallower target.",
+      "raw_start": 287,
+      "raw_end": 1013,
+      "raw_sha256": "278a555549b2cd1ccf61deaeecde1de6841ed88d40e1d44b3d8627ee33eecfa2"
     }
   ]
 }

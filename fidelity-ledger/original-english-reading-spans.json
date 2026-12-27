@@ -8459,5 +8459,16 @@
     "review_date": "2026-12-27",
     "review_pass": "depth",
     "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
+  },
+  {
+    "source": "learning",
+    "pdf_page": 136,
+    "start": 287,
+    "end": 1013,
+    "sha256": "278a555549b2cd1ccf61deaeecde1de6841ed88d40e1d44b3d8627ee33eecfa2",
+    "purpose": "Verify the order of practice, instruction and the changed target in the transfer example.",
+    "review_date": "2026-12-27",
+    "review_pass": "depth",
+    "extraction": "PyMuPDF Page.get_text() per page, zero-based Unicode offsets, end exclusive"
   }
 ]
