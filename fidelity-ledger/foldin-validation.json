@@ -13,7 +13,7 @@
   "reference_budgets": {
     "reference-alexander-dialogic.md": {
       "sections": 9,
-      "tokens_estimated": 4058,
+      "tokens_estimated": 6231,
       "type": "text",
       "depth": "study",
       "target": 7800,
@@ -21,7 +21,7 @@
     },
     "reference-ambrose-learning.md": {
       "sections": 7,
-      "tokens_estimated": 4065,
+      "tokens_estimated": 6382,
       "type": "text",
       "depth": "study",
       "target": 7269,
@@ -29,7 +29,7 @@
     },
     "reference-marton-booth-awareness.md": {
       "sections": 8,
-      "tokens_estimated": 4111,
+      "tokens_estimated": 6696,
       "type": "text",
       "depth": "study",
       "target": 7543,
@@ -37,7 +37,7 @@
     },
     "reference-multimedia-handbook.md": {
       "sections": 46,
-      "tokens_estimated": 7075,
+      "tokens_estimated": 11464,
       "type": "text",
       "depth": "study",
       "target": 13473,
@@ -45,7 +45,7 @@
     },
     "reference-van-merrienboer-complex.md": {
       "sections": 16,
-      "tokens_estimated": 4974,
+      "tokens_estimated": 8440,
       "type": "text",
       "depth": "study",
       "target": 9300,
@@ -60,11 +60,11 @@
   ],
   "runtime_hashes": {
     "SKILL.md": "f73e3ed67333eb6ddc03c7399d5a9c1bc0eeb2f92edb6193efcd2d329cafd56f",
-    "references/reference-alexander-dialogic.md": "65fa6a048584a18568b7942eae917555fb1a28f693e36d5373f2be87a32f1047",
-    "references/reference-ambrose-learning.md": "930bb65f9b961c20461e297843c4ea992726def60c11e7023f2e71eb228110f7",
-    "references/reference-marton-booth-awareness.md": "e966308b8b63049238f3056eca9f61285d12a1c1b74b9668274a57ed5a3e661e",
-    "references/reference-multimedia-handbook.md": "d39f846a456b51beebbadf7949b0cf59030dc8c75f06c63b40f8306796340f7d",
-    "references/reference-van-merrienboer-complex.md": "37338cd8b20675e835fab446b2545e2d02aab385d602166aa3e269fc1b379006",
+    "references/reference-alexander-dialogic.md": "a0931ad46016aaadfa5f0c64330ceb15f043745f7eaa62890f029cb58456d7f0",
+    "references/reference-ambrose-learning.md": "1c86dc9750137df72ed7291c2b60f70aa7413539ebf36b1538c472c67bd45d72",
+    "references/reference-marton-booth-awareness.md": "061317de2f3ac1c948ae48f1aa61a65d939b1c19f1230adcddc3bf407d8d3ede",
+    "references/reference-multimedia-handbook.md": "9f0e6b814490f45683a450cef10a89be4afdf75347136f83c620bf91d1b6c29b",
+    "references/reference-van-merrienboer-complex.md": "d72f4a5e77888a76b81755b7ec9e6d726502ca836047ee3f5fea8b23ada4db88",
     "references/sources.md": "f4c01d28393115f3b0496754f5b656478f2bc75bce2c9a9f51df3614ea6203a1",
     "references/ste-and-chinese.md": "ef5429ec3a9587aaed4fd8d26fab81aee27563685a5d76dc79f4e16dc438657c",
     "examples/flow.svg": "e2ea08b682a1708b94e8f710aba38384704fe5d4d3ac1b720fb7113b4f5167b4",

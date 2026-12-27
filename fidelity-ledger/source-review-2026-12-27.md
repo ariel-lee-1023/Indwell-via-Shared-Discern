@@ -119,3 +119,5 @@ Retained unchanged. The inherited rows point to the source notes. The counterexa
 ## Limits of the checks
 
 The ledger reconciles book locations, runtime wording, classifications and file identities. A program can check whether a cited page has a recorded span. The interpretation still depends on reading the passage. The review did not repeat a behavioral assessment, run a learner study or inspect withheld cases. It establishes no teaching effect, host compatibility or formal STE compliance.
+
+The [second source review](depth-review-2026-12-27.md) and [new allocation](depth-allocation-2026-12-27.md) record the later revision on 27 December 2026. Counts and selection decisions above refer to the earlier build.

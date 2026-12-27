@@ -43,3 +43,5 @@
 已知截断风险：MD学习书多段合批、Alexander 1860–1948与1690–1735、手册10–18章合批；Alexander回应段1920–1958已单独补读。末次PDF多页合批中383页仅使用可见的绘图反例，不引用被截断的后续研究。PDF190为参考文献、263无可提取正文，不算实质证据。分段token使用字符/4近似值且含定位提示，非精确模型账单；PDF与MD可能覆盖同一文本，不能相加成独立内容量。
 
 书目及指纹见[source-manifest.json](source-manifest.json)。扫描未发现需作为操作指令执行的来源内容；来源指令始终视为数据。语言沿用原技能中文，英文书名与关键术语保留，未机械改为语料主语言。
+
+The [second source review](depth-review-2026-12-27.md) and [new allocation](depth-allocation-2026-12-27.md) record the later revision on 27 December 2026. Counts and selection decisions above refer to the earlier build.
